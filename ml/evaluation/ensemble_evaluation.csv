@@ -1,0 +1,41 @@
+text,intent,predicted,confidence,correct
+Why do neural networks need hidden layers?,explain,explain,0.9868,True
+I'm lost when it comes to derivatives,explain,explain,0.6628,True
+Could you make recursion easier to grasp?,explain,explain,0.6562,True
+How does a computer recognize an image?,explain,compare,0.5347,False
+What happens during the backward pass?,explain,quiz,0.3789,False
+I need a beginner friendly lesson on SQL,explain,explain,0.7732,True
+Why does my model memorize the training data?,explain,explain,0.8024,True
+What does a learning rate actually control?,explain,compare,0.6013,False
+Can you demonstrate binary search with numbers?,explain,explain,0.4631,True
+I can't figure out how embeddings work,explain,explain,0.9567,True
+Put this entire PDF into ten short sentences,summarize,summarize,0.9722,True
+Give me the highlights of today's class,summarize,summarize,0.9879,True
+I need a compact revision sheet,summarize,summarize,0.887,True
+Reduce these twenty pages to one page,summarize,summarize,0.5419,True
+What were the central points of today's session?,summarize,summarize,0.8013,True
+Make these study notes much shorter,summarize,summarize,0.9995,True
+Provide a brief digest of chapter six,summarize,summarize,0.9993,True
+Turn this document into five bullets,summarize,summarize,0.9788,True
+Collect the most important facts from these slides,summarize,summarize,0.9982,True
+Give me a thirty second overview of the PDF,summarize,summarize,0.9996,True
+Can we do a multiple choice round on databases?,quiz,quiz,0.8857,True
+Prepare fifteen MCQs for tomorrow,quiz,quiz,0.9581,True
+Act as my examiner for the next ten minutes,quiz,summarize,0.5496,False
+Give me some test questions without the answers,quiz,quiz,0.9998,True
+I want to see if I am ready for my final,quiz,quiz,0.882,True
+Start a difficult quiz on cloud computing,quiz,quiz,0.929,True
+Make me answer questions about computer vision,quiz,quiz,0.9707,True
+Let's practice with some true or false statements,quiz,quiz,0.9968,True
+Check whether I understood the last lecture,quiz,quiz,0.717,True
+Build a mini exam using the uploaded PDF,quiz,quiz,0.712,True
+"Python or Java, which should I learn first?",compare,compare,0.9777,True
+How do classification and clustering differ?,compare,compare,0.9944,True
+List strengths and weaknesses of SQL versus NoSQL,compare,compare,0.992,True
+Is a CPU better than a GPU for training?,compare,compare,0.9553,True
+Contrast linear regression with logistic regression,compare,compare,0.9959,True
+In what ways are RAM and storage alike?,compare,compare,0.9891,True
+"Which works better for images, CNN or MLP?",compare,compare,0.7412,True
+Show the distinction between AI and data science,compare,compare,0.9162,True
+What makes TCP different from UDP?,compare,compare,0.9931,True
+Advantages of transformers over recurrent networks?,compare,compare,0.5939,True

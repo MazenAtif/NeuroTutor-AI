@@ -1,0 +1,22 @@
+# API and storage
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.20,<1
+pydantic>=2.10,<3
+pydantic-settings>=2.7,<3
+SQLAlchemy>=2.0,<2.2
+httpx>=0.28,<0.29
+
+# Retrieval and graph execution
+PyMuPDF>=1.25,<2
+qdrant-client>=1.14,<2
+langchain-core>=1.0,<2
+langchain-text-splitters>=1.0,<2
+langgraph>=1.0,<2
+langgraph-checkpoint>=3,<5
+
+# Match the serialized classifier and its numerical dependencies
+scikit-learn==1.7.2
+joblib==1.5.2
+scipy==1.16.3
+numpy>=2.3.5,<2.6

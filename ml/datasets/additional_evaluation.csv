@@ -1,0 +1,41 @@
+text,intent
+Why do neural networks need hidden layers?,explain
+I'm lost when it comes to derivatives,explain
+Could you make recursion easier to grasp?,explain
+How does a computer recognize an image?,explain
+What happens during the backward pass?,explain
+I need a beginner friendly lesson on SQL,explain
+Why does my model memorize the training data?,explain
+What does a learning rate actually control?,explain
+Can you demonstrate binary search with numbers?,explain
+I can't figure out how embeddings work,explain
+Put this entire PDF into ten short sentences,summarize
+Give me the highlights of today's class,summarize
+I need a compact revision sheet,summarize
+Reduce these twenty pages to one page,summarize
+What were the central points of today's session?,summarize
+Make these study notes much shorter,summarize
+Provide a brief digest of chapter six,summarize
+Turn this document into five bullets,summarize
+Collect the most important facts from these slides,summarize
+Give me a thirty second overview of the PDF,summarize
+Can we do a multiple choice round on databases?,quiz
+Prepare fifteen MCQs for tomorrow,quiz
+Act as my examiner for the next ten minutes,quiz
+Give me some test questions without the answers,quiz
+I want to see if I am ready for my final,quiz
+Start a difficult quiz on cloud computing,quiz
+Make me answer questions about computer vision,quiz
+Let's practice with some true or false statements,quiz
+Check whether I understood the last lecture,quiz
+Build a mini exam using the uploaded PDF,quiz
+"Python or Java, which should I learn first?",compare
+How do classification and clustering differ?,compare
+List strengths and weaknesses of SQL versus NoSQL,compare
+Is a CPU better than a GPU for training?,compare
+Contrast linear regression with logistic regression,compare
+In what ways are RAM and storage alike?,compare
+"Which works better for images, CNN or MLP?",compare
+Show the distinction between AI and data science,compare
+What makes TCP different from UDP?,compare
+Advantages of transformers over recurrent networks?,compare

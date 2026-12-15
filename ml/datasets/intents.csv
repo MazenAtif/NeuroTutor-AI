@@ -1,0 +1,2001 @@
+text,intent,split
+Test my knowledge of autoencoders.,quiz,train
+Prepare a set of exam questions about attention mechanisms.,quiz,train
+Give me a true or false exercise on data augmentation.,quiz,train
+Ask me about regularization one question at a time.,quiz,train
+When should I choose precision over recall?,compare,train
+Give me a true or false exercise on neural networks.,quiz,train
+Can you explain the idea behind batch normalization?,explain,train
+Summarize the lecture on loss functions.,summarize,train
+Generate multiple choice questions on transfer learning.,quiz,train
+What do L1 regularization and L2 regularization have in common?,compare,train
+Condense my notes on attention mechanisms into one paragraph.,summarize,train
+List the differences between MSE and MAE.,compare,train
+Give me a quick recap of pooling.,summarize,train
+Outline the main ideas in the section on word embeddings.,summarize,train
+Give me a quick recap of deep learning.,summarize,train
+What is the difference between L1 regularization and L2 regularization?,compare,train
+How does overfitting differ from underfitting?,compare,train
+Contrast fine-tuning with feature extraction.,compare,train
+Teach me the basics of convolutional neural networks.,explain,train
+Summarize the lecture on word embeddings.,summarize,train
+Extract the highlights of the lesson on pooling.,summarize,train
+How does training loss differ from validation loss?,compare,train
+Make a mock exam covering transfer learning.,quiz,train
+List the differences between Adam and SGD.,compare,train
+Explain RNNs in plain English.,explain,train
+Quiz me on overfitting.,quiz,train
+Help me understand self-attention.,explain,train
+Can you summarize transfer learning in five lines?,summarize,train
+Ask me about data augmentation one question at a time.,quiz,train
+Teach me the basics of batch normalization.,explain,train
+How are Adam and SGD similar?,compare,train
+Quiz me on optimizers.,quiz,train
+Test my knowledge of LSTMs.,quiz,train
+Can I practice pooling with some MCQs?,quiz,train
+I'm confused about the part on RNNs.,explain,train
+Walk me through batch normalization step by step.,explain,train
+Quiz me on recurrent neural networks.,quiz,train
+What is the difference between bias and variance?,compare,train
+Give me a quick recap of LSTMs.,summarize,train
+Shorten the reading on loss functions.,summarize,train
+I don't understand batch normalization yet.,explain,train
+Give me a short summary of attention mechanisms.,summarize,train
+supervised learning vs unsupervised learning: which one should I use?,compare,train
+Could you illustrate LSTMs with a real application?,explain,train
+Can I practice optimizers with some MCQs?,quiz,train
+Show me Adam and SGD side by side.,compare,train
+Teach me the basics of activation functions.,explain,train
+Ask me about attention mechanisms one question at a time.,quiz,train
+Extract the highlights of the lesson on transfer learning.,summarize,train
+When should I choose L1 regularization over L2 regularization?,compare,train
+How does fine-tuning differ from feature extraction?,compare,train
+Give me an intuitive example of attention mechanisms.,explain,train
+Give me a practice test on autoencoders.,quiz,train
+List the key points from the slides on backpropagation.,summarize,train
+Summarize the lecture on attention mechanisms.,summarize,train
+I'm confused about the part on optimizers.,explain,train
+Extract the highlights of the lesson on gradient descent.,summarize,train
+Can you explain the idea behind activation functions?,explain,train
+What are the main takeaways from transformers?,summarize,train
+Create a short quiz about LSTMs.,quiz,train
+Test my knowledge of word embeddings.,quiz,train
+Summarize the lecture on optimizers.,summarize,train
+Give me an intuitive example of activation functions.,explain,train
+Shorten the reading on word embeddings.,summarize,train
+Can you explain the idea behind self-attention?,explain,train
+What does the term backpropagation mean?,explain,train
+List the key points from the slides on optimizers.,summarize,train
+Could you illustrate CNNs with a real application?,explain,train
+precision vs recall: which one should I use?,compare,train
+ReLU vs sigmoid: which one should I use?,compare,train
+Can you summarize GANs in five lines?,summarize,train
+How are fine-tuning and feature extraction similar?,compare,train
+Give me a true or false exercise on optimizers.,quiz,train
+Why do we need data augmentation?,explain,train
+Give me an intuitive example of word embeddings.,explain,train
+Make a mock exam covering batch normalization.,quiz,train
+Shorten the reading on data augmentation.,summarize,train
+Check my understanding of word embeddings.,quiz,train
+Give me a true or false exercise on activation functions.,quiz,train
+What are the pros and cons of a perceptron versus an MLP?,compare,train
+Give me a short summary of recurrent neural networks.,summarize,train
+How would you describe deep learning to a beginner?,explain,train
+Create brief revision notes on dropout.,summarize,train
+List the key points from the slides on regularization.,summarize,train
+Explain backpropagation in plain English.,explain,train
+When should I choose tanh over ReLU?,compare,train
+What is the difference between a perceptron and an MLP?,compare,train
+Help me understand overfitting.,explain,train
+Give me a short summary of LSTMs.,summarize,train
+Make a mock exam covering deep learning.,quiz,train
+What are the main takeaways from activation functions?,summarize,train
+Outline the main ideas in the section on LSTMs.,summarize,train
+Show me how regularization works in practice.,explain,train
+I don't understand convolutional neural networks yet.,explain,train
+Teach me the basics of recurrent neural networks.,explain,train
+When should I choose max pooling over average pooling?,compare,train
+Create a short quiz about activation functions.,quiz,train
+Contrast Adam with SGD.,compare,train
+Explain pooling in plain English.,explain,train
+Walk me through data augmentation step by step.,explain,train
+Teach me the basics of dropout.,explain,train
+Compare padding and striding.,compare,train
+Ask me five questions about data augmentation.,quiz,train
+Give me a practice test on RNNs.,quiz,train
+Could you illustrate deep learning with a real application?,explain,train
+Could you illustrate batch normalization with a real application?,explain,train
+Can I practice regularization with some MCQs?,quiz,train
+List the differences between encoders and decoders.,compare,train
+List the differences between bias and variance.,compare,train
+What does the term deep learning mean?,explain,train
+Teach me the basics of data augmentation.,explain,train
+Generate multiple choice questions on backpropagation.,quiz,train
+Give me a comparison of a perceptron and an MLP.,compare,train
+Check my understanding of backpropagation.,quiz,train
+Ask me about recurrent neural networks one question at a time.,quiz,train
+Explain the trade-offs between dropout and batch normalization.,compare,train
+Give me a true or false exercise on self-attention.,quiz,train
+Contrast L1 regularization with L2 regularization.,compare,train
+What is the difference between CNNs and RNNs?,compare,train
+Give me a concise overview of dropout.,summarize,train
+Create brief revision notes on convolutional neural networks.,summarize,train
+Summarize the lecture on regularization.,summarize,train
+How are supervised learning and unsupervised learning similar?,compare,train
+Quiz me on convolutional neural networks.,quiz,train
+Could you illustrate regularization with a real application?,explain,train
+List the differences between padding and striding.,compare,train
+What do transformers and RNNs have in common?,compare,train
+Compare classification and regression.,compare,train
+Give me an intuitive example of pooling.,explain,train
+softmax vs sigmoid: which one should I use?,compare,train
+When should I choose MSE over MAE?,compare,train
+Contrast ReLU with sigmoid.,compare,train
+Can I practice transformers with some MCQs?,quiz,train
+Can you compare ReLU with sigmoid in a table?,compare,train
+Can you compare tanh with ReLU in a table?,compare,train
+Summarize the lecture on neural networks.,summarize,train
+Recap the chapter on transfer learning for me.,summarize,train
+Can I practice recurrent neural networks with some MCQs?,quiz,train
+I want to test myself on recurrent neural networks.,quiz,train
+How does bias differ from variance?,compare,train
+Can you explain the idea behind dropout?,explain,train
+Explain the trade-offs between bias and variance.,compare,train
+Explain dropout in plain English.,explain,train
+I don't understand word embeddings yet.,explain,train
+How are overfitting and underfitting similar?,compare,train
+What do gradient descent and stochastic gradient descent have in common?,compare,train
+Challenge me with a hard question on RNNs.,quiz,train
+Can you compare supervised learning with unsupervised learning in a table?,compare,train
+I want to test myself on dropout.,quiz,train
+Can you explain the idea behind neural networks?,explain,train
+Walk me through transfer learning step by step.,explain,train
+I want to test myself on self-attention.,quiz,train
+Why do we need word embeddings?,explain,train
+Turn the material on attention mechanisms into bullet points.,summarize,train
+Challenge me with a hard question on transformers.,quiz,train
+Can I practice transfer learning with some MCQs?,quiz,train
+Make a mock exam covering recurrent neural networks.,quiz,train
+Create brief revision notes on RNNs.,summarize,train
+Recap the chapter on backpropagation for me.,summarize,train
+Can I practice GANs with some MCQs?,quiz,train
+Show me encoders and decoders side by side.,compare,train
+Ask me about LSTMs one question at a time.,quiz,train
+How would you describe overfitting to a beginner?,explain,train
+Compare LSTMs and GRUs.,compare,train
+Compare gradient descent and stochastic gradient descent.,compare,train
+Make a mock exam covering overfitting.,quiz,train
+MSE vs MAE: which one should I use?,compare,train
+List the key points from the slides on neural networks.,summarize,train
+Test my knowledge of self-attention.,quiz,train
+Summarize the lecture on batch normalization.,summarize,train
+Create brief revision notes on word embeddings.,summarize,train
+Help me understand neural networks.,explain,train
+What do max pooling and average pooling have in common?,compare,train
+Test my knowledge of batch normalization.,quiz,train
+Give me a quick recap of self-attention.,summarize,train
+Prepare a set of exam questions about data augmentation.,quiz,train
+Create a short quiz about optimizers.,quiz,train
+Turn the material on neural networks into bullet points.,summarize,train
+Can you summarize batch normalization in five lines?,summarize,train
+Generate multiple choice questions on data augmentation.,quiz,train
+Condense my notes on batch normalization into one paragraph.,summarize,train
+Break down the concept of neural networks for me.,explain,train
+Turn the material on data augmentation into bullet points.,summarize,train
+Can you explain the idea behind pooling?,explain,train
+Can I practice autoencoders with some MCQs?,quiz,train
+Give me a concise overview of pooling.,summarize,train
+Why do we need LSTMs?,explain,train
+Ask me five questions about CNNs.,quiz,train
+Explain gradient descent in plain English.,explain,train
+Give me a practice test on neural networks.,quiz,train
+Give me an intuitive example of optimizers.,explain,train
+What are the main takeaways from attention mechanisms?,summarize,train
+Explain the trade-offs between ReLU and sigmoid.,compare,train
+Prepare a set of exam questions about optimizers.,quiz,train
+What do overfitting and underfitting have in common?,compare,train
+How are LSTMs and GRUs similar?,compare,train
+I want to test myself on transfer learning.,quiz,train
+Create brief revision notes on autoencoders.,summarize,train
+How does CNNs differ from RNNs?,compare,train
+What are the pros and cons of tanh versus ReLU?,compare,train
+Explain the trade-offs between gradient descent and stochastic gradient descent.,compare,train
+Compare dropout and batch normalization.,compare,train
+Give me a practice test on transformers.,quiz,train
+Challenge me with a hard question on autoencoders.,quiz,train
+Give me a short summary of gradient descent.,summarize,train
+Can you explain the idea behind overfitting?,explain,train
+Show me LSTMs and GRUs side by side.,compare,train
+Ask me five questions about convolutional neural networks.,quiz,train
+Could you illustrate gradient descent with a real application?,explain,train
+Create a short quiz about regularization.,quiz,train
+Challenge me with a hard question on LSTMs.,quiz,train
+Recap the chapter on autoencoders for me.,summarize,train
+Show me how autoencoders works in practice.,explain,train
+I'm confused about the part on loss functions.,explain,train
+Can you explain the idea behind word embeddings?,explain,train
+Shorten the reading on autoencoders.,summarize,train
+Check my understanding of GANs.,quiz,train
+Help me understand loss functions.,explain,train
+Give me a quick recap of CNNs.,summarize,train
+Ask me about backpropagation one question at a time.,quiz,train
+Recap the chapter on recurrent neural networks for me.,summarize,train
+Show me ReLU and sigmoid side by side.,compare,train
+Explain GANs in plain English.,explain,train
+Can I practice deep learning with some MCQs?,quiz,train
+Break down the concept of deep learning for me.,explain,train
+Give me an intuitive example of gradient descent.,explain,train
+Can you compare softmax with sigmoid in a table?,compare,train
+I don't understand LSTMs yet.,explain,train
+How does classification differ from regression?,compare,train
+What is the difference between max pooling and average pooling?,compare,train
+Give me a concise overview of recurrent neural networks.,summarize,train
+Compare tanh and ReLU.,compare,train
+Outline the main ideas in the section on backpropagation.,summarize,train
+Generate multiple choice questions on optimizers.,quiz,train
+Give me a true or false exercise on CNNs.,quiz,train
+How are bias and variance similar?,compare,train
+List the differences between transformers and RNNs.,compare,train
+I'm confused about the part on backpropagation.,explain,train
+Outline the main ideas in the section on recurrent neural networks.,summarize,train
+Why do we need autoencoders?,explain,train
+What do ReLU and sigmoid have in common?,compare,train
+Summarize the lecture on data augmentation.,summarize,train
+Give me a comparison of attention and self-attention.,compare,train
+Give me a true or false exercise on overfitting.,quiz,train
+Ask me about overfitting one question at a time.,quiz,train
+Explain activation functions in plain English.,explain,train
+Quiz me on batch normalization.,quiz,train
+Shorten the reading on attention mechanisms.,summarize,train
+Condense my notes on neural networks into one paragraph.,summarize,train
+List the differences between training loss and validation loss.,compare,train
+Prepare a set of exam questions about dropout.,quiz,train
+Give me a practice test on attention mechanisms.,quiz,train
+What does the term autoencoders mean?,explain,train
+Contrast transformers with RNNs.,compare,train
+Challenge me with a hard question on CNNs.,quiz,train
+Give me a quick recap of dropout.,summarize,train
+Give me a concise overview of regularization.,summarize,train
+Compare max pooling and average pooling.,compare,train
+Shorten the reading on backpropagation.,summarize,train
+Make a mock exam covering GANs.,quiz,train
+Give me a practice test on word embeddings.,quiz,train
+Give me a short summary of convolutional neural networks.,summarize,train
+Give me a true or false exercise on convolutional neural networks.,quiz,train
+Explain the trade-offs between a perceptron and an MLP.,compare,train
+Can you summarize autoencoders in five lines?,summarize,train
+I want to test myself on word embeddings.,quiz,train
+Can you summarize RNNs in five lines?,summarize,train
+Break down the concept of LSTMs for me.,explain,train
+Contrast overfitting with underfitting.,compare,train
+Create a short quiz about dropout.,quiz,train
+Ask me five questions about deep learning.,quiz,train
+Quiz me on RNNs.,quiz,train
+Create brief revision notes on regularization.,summarize,train
+Contrast a batch with an epoch.,compare,train
+Summarize the lecture on RNNs.,summarize,train
+Can you compare precision with recall in a table?,compare,train
+Give me a practice test on dropout.,quiz,train
+Give me a practice test on optimizers.,quiz,train
+I want to test myself on optimizers.,quiz,train
+Ask me about loss functions one question at a time.,quiz,train
+Give me a practice test on pooling.,quiz,train
+Explain deep learning in plain English.,explain,train
+Condense my notes on overfitting into one paragraph.,summarize,train
+Compare transformers and RNNs.,compare,train
+Create brief revision notes on pooling.,summarize,train
+List the differences between GANs and VAEs.,compare,train
+Summarize the lecture on transfer learning.,summarize,train
+List the differences between supervised learning and unsupervised learning.,compare,train
+Can I practice backpropagation with some MCQs?,quiz,train
+Contrast CNNs with RNNs.,compare,train
+Show me CNNs and RNNs side by side.,compare,train
+Show me how pooling works in practice.,explain,train
+Shorten the reading on transformers.,summarize,train
+Give me an intuitive example of recurrent neural networks.,explain,train
+Shorten the reading on batch normalization.,summarize,train
+Compare a batch and an epoch.,compare,train
+Challenge me with a hard question on deep learning.,quiz,train
+What are the pros and cons of overfitting versus underfitting?,compare,train
+What are the pros and cons of CNNs versus RNNs?,compare,train
+Break down the concept of RNNs for me.,explain,train
+When should I choose fine-tuning over feature extraction?,compare,train
+Prepare a set of exam questions about loss functions.,quiz,train
+Quiz me on CNNs.,quiz,train
+I'm confused about the part on deep learning.,explain,train
+How would you describe activation functions to a beginner?,explain,train
+What does the term self-attention mean?,explain,train
+What are the main takeaways from word embeddings?,summarize,train
+Check my understanding of regularization.,quiz,train
+Can you explain the idea behind autoencoders?,explain,train
+Walk me through overfitting step by step.,explain,train
+Summarize the lecture on self-attention.,summarize,train
+Give me a short summary of CNNs.,summarize,train
+Help me understand deep learning.,explain,train
+Create brief revision notes on transfer learning.,summarize,train
+Prepare a set of exam questions about transfer learning.,quiz,train
+Turn the material on transformers into bullet points.,summarize,train
+How are MSE and MAE similar?,compare,train
+Ask me five questions about batch normalization.,quiz,train
+Why do we need loss functions?,explain,train
+Outline the main ideas in the section on loss functions.,summarize,train
+Compare attention and self-attention.,compare,train
+Give me a quick recap of word embeddings.,summarize,train
+Give me a true or false exercise on transformers.,quiz,train
+Quiz me on transfer learning.,quiz,train
+Make a mock exam covering attention mechanisms.,quiz,train
+Help me understand backpropagation.,explain,train
+Walk me through autoencoders step by step.,explain,train
+Generate multiple choice questions on autoencoders.,quiz,train
+How does precision differ from recall?,compare,train
+When should I choose overfitting over underfitting?,compare,train
+How does softmax differ from sigmoid?,compare,train
+Could you illustrate dropout with a real application?,explain,train
+Extract the highlights of the lesson on neural networks.,summarize,train
+I want to test myself on neural networks.,quiz,train
+Can I practice dropout with some MCQs?,quiz,train
+What does the term activation functions mean?,explain,train
+What is the difference between fine-tuning and feature extraction?,compare,train
+Condense my notes on dropout into one paragraph.,summarize,train
+Give me a practice test on overfitting.,quiz,train
+What is the difference between supervised learning and unsupervised learning?,compare,train
+Create brief revision notes on neural networks.,summarize,train
+Walk me through word embeddings step by step.,explain,train
+Give me a concise overview of self-attention.,summarize,train
+Give me a practice test on data augmentation.,quiz,train
+How does max pooling differ from average pooling?,compare,train
+Walk me through optimizers step by step.,explain,train
+Can I practice loss functions with some MCQs?,quiz,train
+Prepare a set of exam questions about neural networks.,quiz,train
+Make a mock exam covering transformers.,quiz,train
+Quiz me on activation functions.,quiz,train
+Can you summarize CNNs in five lines?,summarize,train
+What are the pros and cons of transformers versus RNNs?,compare,train
+Ask me five questions about dropout.,quiz,train
+Shorten the reading on GANs.,summarize,train
+Give me an intuitive example of autoencoders.,explain,train
+Give me a quick recap of autoencoders.,summarize,train
+When should I choose Adam over SGD?,compare,train
+Quiz me on GANs.,quiz,train
+Test my knowledge of convolutional neural networks.,quiz,train
+Ask me five questions about activation functions.,quiz,train
+Create brief revision notes on self-attention.,summarize,train
+Challenge me with a hard question on optimizers.,quiz,train
+Check my understanding of transfer learning.,quiz,train
+How would you describe LSTMs to a beginner?,explain,train
+List the key points from the slides on gradient descent.,summarize,train
+Walk me through activation functions step by step.,explain,train
+Give me a true or false exercise on batch normalization.,quiz,train
+Give me a comparison of classification and regression.,compare,train
+What do Adam and SGD have in common?,compare,train
+How are max pooling and average pooling similar?,compare,train
+Check my understanding of RNNs.,quiz,train
+Explain data augmentation in plain English.,explain,train
+fine-tuning vs feature extraction: which one should I use?,compare,train
+Could you illustrate transformers with a real application?,explain,train
+Challenge me with a hard question on attention mechanisms.,quiz,train
+List the key points from the slides on activation functions.,summarize,train
+Challenge me with a hard question on self-attention.,quiz,train
+Shorten the reading on convolutional neural networks.,summarize,train
+How are ReLU and sigmoid similar?,compare,train
+What does the term data augmentation mean?,explain,train
+Ask me about CNNs one question at a time.,quiz,train
+Generate multiple choice questions on neural networks.,quiz,train
+Test my knowledge of CNNs.,quiz,train
+What is the difference between gradient descent and stochastic gradient descent?,compare,train
+What does the term CNNs mean?,explain,train
+Make a mock exam covering word embeddings.,quiz,train
+Check my understanding of LSTMs.,quiz,train
+Create a short quiz about recurrent neural networks.,quiz,train
+Check my understanding of self-attention.,quiz,train
+Turn the material on loss functions into bullet points.,summarize,train
+I'm confused about the part on convolutional neural networks.,explain,train
+Make a mock exam covering neural networks.,quiz,train
+When should I choose bias over variance?,compare,train
+Help me understand optimizers.,explain,train
+Explain the trade-offs between fine-tuning and feature extraction.,compare,train
+When should I choose a batch over an epoch?,compare,train
+Explain the trade-offs between Adam and SGD.,compare,train
+Generate multiple choice questions on word embeddings.,quiz,train
+What are the main takeaways from neural networks?,summarize,train
+Help me understand regularization.,explain,train
+Can you summarize word embeddings in five lines?,summarize,train
+Create brief revision notes on attention mechanisms.,summarize,train
+Give me a short summary of overfitting.,summarize,train
+Break down the concept of CNNs for me.,explain,train
+Teach me the basics of word embeddings.,explain,train
+Turn the material on dropout into bullet points.,summarize,train
+Prepare a set of exam questions about LSTMs.,quiz,train
+Outline the main ideas in the section on CNNs.,summarize,train
+Show me how convolutional neural networks works in practice.,explain,train
+Break down the concept of overfitting for me.,explain,train
+Extract the highlights of the lesson on deep learning.,summarize,train
+What do supervised learning and unsupervised learning have in common?,compare,train
+Compare training loss and validation loss.,compare,train
+Give me a comparison of transformers and RNNs.,compare,train
+Teach me the basics of backpropagation.,explain,train
+Recap the chapter on overfitting for me.,summarize,train
+What does the term pooling mean?,explain,train
+Can you summarize recurrent neural networks in five lines?,summarize,train
+Give me a comparison of padding and striding.,compare,train
+Give me a true or false exercise on loss functions.,quiz,train
+Show me how transfer learning works in practice.,explain,train
+Condense my notes on optimizers into one paragraph.,summarize,train
+Show me fine-tuning and feature extraction side by side.,compare,train
+How would you describe gradient descent to a beginner?,explain,train
+Turn the material on self-attention into bullet points.,summarize,train
+How would you describe transfer learning to a beginner?,explain,train
+List the differences between gradient descent and stochastic gradient descent.,compare,train
+Explain the trade-offs between L1 regularization and L2 regularization.,compare,train
+Extract the highlights of the lesson on word embeddings.,summarize,train
+Prepare a set of exam questions about pooling.,quiz,train
+What do MSE and MAE have in common?,compare,train
+Why do we need regularization?,explain,train
+Test my knowledge of recurrent neural networks.,quiz,train
+Create a short quiz about transfer learning.,quiz,train
+overfitting vs underfitting: which one should I use?,compare,train
+Turn the material on backpropagation into bullet points.,summarize,train
+Ask me about dropout one question at a time.,quiz,train
+Can you summarize dropout in five lines?,summarize,train
+What are the main takeaways from self-attention?,summarize,train
+What does the term batch normalization mean?,explain,train
+List the differences between dropout and batch normalization.,compare,train
+Help me understand activation functions.,explain,train
+Create a short quiz about backpropagation.,quiz,train
+What are the main takeaways from LSTMs?,summarize,train
+Walk me through deep learning step by step.,explain,train
+Give me a short summary of neural networks.,summarize,train
+Prepare a set of exam questions about transformers.,quiz,train
+Help me understand recurrent neural networks.,explain,train
+I'm confused about the part on transfer learning.,explain,train
+I don't understand pooling yet.,explain,train
+Test my knowledge of RNNs.,quiz,train
+Walk me through dropout step by step.,explain,train
+Turn the material on gradient descent into bullet points.,summarize,train
+I don't understand recurrent neural networks yet.,explain,train
+Show me supervised learning and unsupervised learning side by side.,compare,train
+Ask me about word embeddings one question at a time.,quiz,train
+I want to test myself on CNNs.,quiz,train
+Recap the chapter on convolutional neural networks for me.,summarize,train
+Give me a short summary of transformers.,summarize,train
+Quiz me on pooling.,quiz,train
+Outline the main ideas in the section on GANs.,summarize,train
+What is the difference between padding and striding?,compare,train
+Summarize the lecture on recurrent neural networks.,summarize,train
+Can you explain the idea behind GANs?,explain,train
+Recap the chapter on deep learning for me.,summarize,train
+Challenge me with a hard question on activation functions.,quiz,train
+Challenge me with a hard question on GANs.,quiz,train
+Teach me the basics of overfitting.,explain,train
+Summarize the lecture on GANs.,summarize,train
+Teach me the basics of deep learning.,explain,train
+Give me a true or false exercise on autoencoders.,quiz,train
+How are classification and regression similar?,compare,train
+Teach me the basics of self-attention.,explain,train
+Test my knowledge of deep learning.,quiz,train
+Show me how attention mechanisms works in practice.,explain,train
+Ask me about gradient descent one question at a time.,quiz,train
+Show me max pooling and average pooling side by side.,compare,train
+Give me a comparison of encoders and decoders.,compare,train
+Give me a true or false exercise on recurrent neural networks.,quiz,train
+Outline the main ideas in the section on convolutional neural networks.,summarize,train
+Can you explain the idea behind LSTMs?,explain,train
+Outline the main ideas in the section on deep learning.,summarize,train
+Turn the material on pooling into bullet points.,summarize,train
+What do bias and variance have in common?,compare,train
+Help me understand transformers.,explain,train
+Ask me about activation functions one question at a time.,quiz,train
+Outline the main ideas in the section on RNNs.,summarize,train
+Adam vs SGD: which one should I use?,compare,train
+Give me a concise overview of batch normalization.,summarize,train
+Show me how CNNs works in practice.,explain,train
+I don't understand transfer learning yet.,explain,train
+Can you summarize pooling in five lines?,summarize,train
+Condense my notes on autoencoders into one paragraph.,summarize,train
+Walk me through convolutional neural networks step by step.,explain,train
+Can you summarize backpropagation in five lines?,summarize,train
+Condense my notes on loss functions into one paragraph.,summarize,train
+Prepare a set of exam questions about gradient descent.,quiz,train
+List the differences between softmax and sigmoid.,compare,train
+Generate multiple choice questions on deep learning.,quiz,train
+How are softmax and sigmoid similar?,compare,train
+Give me a concise overview of backpropagation.,summarize,train
+Can I practice CNNs with some MCQs?,quiz,train
+Outline the main ideas in the section on transfer learning.,summarize,train
+Explain the trade-offs between softmax and sigmoid.,compare,train
+Give me a quick recap of optimizers.,summarize,train
+Outline the main ideas in the section on transformers.,summarize,train
+Extract the highlights of the lesson on self-attention.,summarize,train
+Generate multiple choice questions on RNNs.,quiz,train
+Explain the trade-offs between padding and striding.,compare,train
+Challenge me with a hard question on convolutional neural networks.,quiz,train
+Can you summarize deep learning in five lines?,summarize,train
+Why do we need transfer learning?,explain,train
+List the key points from the slides on recurrent neural networks.,summarize,train
+I don't understand RNNs yet.,explain,train
+classification vs regression: which one should I use?,compare,train
+Shorten the reading on activation functions.,summarize,train
+What are the pros and cons of precision versus recall?,compare,train
+What does the term gradient descent mean?,explain,train
+What does the term transformers mean?,explain,train
+What are the pros and cons of dropout versus batch normalization?,compare,train
+Help me understand convolutional neural networks.,explain,train
+Give me a quick recap of backpropagation.,summarize,train
+Give me a short summary of autoencoders.,summarize,train
+Walk me through loss functions step by step.,explain,train
+What is the difference between classification and regression?,compare,train
+Condense my notes on regularization into one paragraph.,summarize,train
+How are training loss and validation loss similar?,compare,train
+Walk me through gradient descent step by step.,explain,train
+Give me an intuitive example of LSTMs.,explain,train
+Outline the main ideas in the section on self-attention.,summarize,train
+Contrast MSE with MAE.,compare,train
+What are the pros and cons of max pooling versus average pooling?,compare,train
+Condense my notes on transformers into one paragraph.,summarize,train
+Break down the concept of loss functions for me.,explain,train
+Ask me about RNNs one question at a time.,quiz,train
+I don't understand transformers yet.,explain,train
+Outline the main ideas in the section on autoencoders.,summarize,train
+Show me attention and self-attention side by side.,compare,train
+Break down the concept of self-attention for me.,explain,train
+Walk me through transformers step by step.,explain,train
+Can you explain the idea behind RNNs?,explain,train
+Break down the concept of transformers for me.,explain,train
+Make a mock exam covering autoencoders.,quiz,train
+When should I choose supervised learning over unsupervised learning?,compare,train
+Show me how activation functions works in practice.,explain,train
+Ask me about transfer learning one question at a time.,quiz,train
+Summarize the lecture on overfitting.,summarize,train
+Why do we need batch normalization?,explain,train
+Compare precision and recall.,compare,train
+How does a perceptron differ from an MLP?,compare,train
+What is the difference between a batch and an epoch?,compare,train
+Break down the concept of regularization for me.,explain,train
+Recap the chapter on word embeddings for me.,summarize,train
+Give me a practice test on batch normalization.,quiz,train
+Turn the material on deep learning into bullet points.,summarize,train
+Could you illustrate RNNs with a real application?,explain,train
+Check my understanding of overfitting.,quiz,train
+Contrast bias with variance.,compare,train
+dropout vs batch normalization: which one should I use?,compare,train
+I don't understand deep learning yet.,explain,train
+Compare MSE and MAE.,compare,train
+Challenge me with a hard question on overfitting.,quiz,train
+Give me a concise overview of CNNs.,summarize,train
+Show me GANs and VAEs side by side.,compare,train
+Show me MSE and MAE side by side.,compare,train
+Ask me five questions about neural networks.,quiz,train
+Break down the concept of gradient descent for me.,explain,train
+What are the main takeaways from regularization?,summarize,train
+Explain the trade-offs between attention and self-attention.,compare,train
+Test my knowledge of transformers.,quiz,train
+What are the pros and cons of gradient descent versus stochastic gradient descent?,compare,train
+Ask me five questions about loss functions.,quiz,train
+Summarize the lecture on gradient descent.,summarize,train
+Ask me five questions about gradient descent.,quiz,train
+Compare CNNs and RNNs.,compare,train
+Shorten the reading on neural networks.,summarize,train
+Ask me five questions about backpropagation.,quiz,train
+What do softmax and sigmoid have in common?,compare,train
+Turn the material on word embeddings into bullet points.,summarize,train
+Quiz me on deep learning.,quiz,train
+Why do we need recurrent neural networks?,explain,train
+Show me how recurrent neural networks works in practice.,explain,train
+Make a mock exam covering gradient descent.,quiz,train
+Explain optimizers in plain English.,explain,train
+What are the main takeaways from dropout?,summarize,train
+Give me a quick recap of gradient descent.,summarize,train
+Contrast supervised learning with unsupervised learning.,compare,train
+Why do we need RNNs?,explain,train
+Create brief revision notes on data augmentation.,summarize,train
+Can you compare LSTMs with GRUs in a table?,compare,train
+Compare overfitting and underfitting.,compare,train
+Give me a comparison of gradient descent and stochastic gradient descent.,compare,train
+Help me understand word embeddings.,explain,train
+Give me an intuitive example of CNNs.,explain,train
+Recap the chapter on attention mechanisms for me.,summarize,train
+Explain autoencoders in plain English.,explain,train
+Explain the trade-offs between training loss and validation loss.,compare,train
+Break down the concept of batch normalization for me.,explain,train
+Break down the concept of GANs for me.,explain,train
+I'm confused about the part on neural networks.,explain,train
+How would you describe regularization to a beginner?,explain,train
+Summarize the lecture on LSTMs.,summarize,train
+What do a perceptron and an MLP have in common?,compare,train
+I want to test myself on backpropagation.,quiz,train
+Quiz me on transformers.,quiz,train
+I'm confused about the part on batch normalization.,explain,train
+Generate multiple choice questions on gradient descent.,quiz,train
+Explain the trade-offs between LSTMs and GRUs.,compare,train
+Explain the trade-offs between precision and recall.,compare,train
+How are GANs and VAEs similar?,compare,train
+Compare a perceptron and an MLP.,compare,train
+Check my understanding of recurrent neural networks.,quiz,train
+Generate multiple choice questions on CNNs.,quiz,train
+What are the main takeaways from GANs?,summarize,train
+Challenge me with a hard question on word embeddings.,quiz,train
+Give me a comparison of Adam and SGD.,compare,train
+How would you describe recurrent neural networks to a beginner?,explain,train
+I want to test myself on overfitting.,quiz,train
+How would you describe self-attention to a beginner?,explain,train
+Shorten the reading on recurrent neural networks.,summarize,train
+Create a short quiz about attention mechanisms.,quiz,train
+Shorten the reading on overfitting.,summarize,train
+Condense my notes on CNNs into one paragraph.,summarize,train
+Give me a practice test on CNNs.,quiz,train
+Break down the concept of recurrent neural networks for me.,explain,train
+Can you compare padding with striding in a table?,compare,train
+Prepare a set of exam questions about convolutional neural networks.,quiz,train
+What is the difference between MSE and MAE?,compare,train
+Contrast tanh with ReLU.,compare,train
+What are the main takeaways from CNNs?,summarize,train
+Summarize the lecture on CNNs.,summarize,train
+List the key points from the slides on data augmentation.,summarize,train
+I don't understand dropout yet.,explain,train
+attention vs self-attention: which one should I use?,compare,train
+Create a short quiz about self-attention.,quiz,train
+Explain word embeddings in plain English.,explain,train
+I'm confused about the part on self-attention.,explain,train
+Give me a quick recap of data augmentation.,summarize,train
+Ask me about self-attention one question at a time.,quiz,train
+Can you summarize attention mechanisms in five lines?,summarize,train
+Quiz me on dropout.,quiz,train
+Recap the chapter on CNNs for me.,summarize,train
+Summarize the lecture on transformers.,summarize,train
+Can you explain the idea behind optimizers?,explain,train
+Outline the main ideas in the section on attention mechanisms.,summarize,train
+I don't understand neural networks yet.,explain,train
+Show me a perceptron and an MLP side by side.,compare,train
+Challenge me with a hard question on pooling.,quiz,train
+Compare Adam and SGD.,compare,train
+Why do we need neural networks?,explain,train
+What is the difference between transformers and RNNs?,compare,train
+Can you compare Adam with SGD in a table?,compare,train
+Help me understand gradient descent.,explain,train
+Generate multiple choice questions on overfitting.,quiz,train
+Give me a short summary of transfer learning.,summarize,train
+Can you summarize activation functions in five lines?,summarize,train
+Create a short quiz about overfitting.,quiz,train
+Show me how overfitting works in practice.,explain,train
+Can you explain the idea behind recurrent neural networks?,explain,train
+Explain the trade-offs between classification and regression.,compare,train
+Prepare a set of exam questions about regularization.,quiz,train
+Compare supervised learning and unsupervised learning.,compare,train
+What is the difference between LSTMs and GRUs?,compare,train
+Shorten the reading on deep learning.,summarize,train
+Make a mock exam covering self-attention.,quiz,train
+Give me a true or false exercise on word embeddings.,quiz,train
+What does the term RNNs mean?,explain,train
+Can you summarize gradient descent in five lines?,summarize,train
+Show me padding and striding side by side.,compare,train
+Make a mock exam covering RNNs.,quiz,train
+How does supervised learning differ from unsupervised learning?,compare,train
+Generate multiple choice questions on attention mechanisms.,quiz,train
+What is the difference between attention and self-attention?,compare,train
+Give me a comparison of a batch and an epoch.,compare,train
+Teach me the basics of attention mechanisms.,explain,train
+Explain the trade-offs between overfitting and underfitting.,compare,train
+Give me a practice test on regularization.,quiz,train
+Give me a concise overview of GANs.,summarize,train
+Create a short quiz about CNNs.,quiz,train
+Prepare a set of exam questions about batch normalization.,quiz,train
+Give me a practice test on activation functions.,quiz,train
+Can you explain the idea behind transfer learning?,explain,train
+Can you explain the idea behind loss functions?,explain,train
+Shorten the reading on optimizers.,summarize,train
+Walk me through CNNs step by step.,explain,train
+Shorten the reading on pooling.,summarize,train
+What is the difference between encoders and decoders?,compare,train
+Prepare a set of exam questions about backpropagation.,quiz,train
+Walk me through backpropagation step by step.,explain,train
+bias vs variance: which one should I use?,compare,train
+I want to test myself on loss functions.,quiz,train
+Prepare a set of exam questions about activation functions.,quiz,train
+Help me understand dropout.,explain,train
+How would you describe dropout to a beginner?,explain,train
+Compare GANs and VAEs.,compare,train
+Break down the concept of activation functions for me.,explain,train
+Show me overfitting and underfitting side by side.,compare,train
+I'm confused about the part on CNNs.,explain,train
+Can I practice convolutional neural networks with some MCQs?,quiz,train
+What are the main takeaways from pooling?,summarize,train
+Could you illustrate loss functions with a real application?,explain,train
+I'm confused about the part on autoencoders.,explain,train
+Check my understanding of loss functions.,quiz,train
+How would you describe loss functions to a beginner?,explain,train
+Can you compare a batch with an epoch in a table?,compare,train
+When should I choose dropout over batch normalization?,compare,train
+What are the main takeaways from deep learning?,summarize,train
+Contrast attention with self-attention.,compare,train
+Contrast GANs with VAEs.,compare,train
+Shorten the reading on dropout.,summarize,train
+I want to test myself on batch normalization.,quiz,train
+Quiz me on loss functions.,quiz,train
+Extract the highlights of the lesson on backpropagation.,summarize,train
+Compare encoders and decoders.,compare,train
+Turn the material on transfer learning into bullet points.,summarize,train
+Give me a short summary of backpropagation.,summarize,train
+Can you explain the idea behind gradient descent?,explain,train
+How are encoders and decoders similar?,compare,train
+Give me a concise overview of word embeddings.,summarize,train
+Check my understanding of CNNs.,quiz,train
+Condense my notes on backpropagation into one paragraph.,summarize,train
+What does the term overfitting mean?,explain,train
+Give me a short summary of regularization.,summarize,train
+Challenge me with a hard question on batch normalization.,quiz,train
+Extract the highlights of the lesson on activation functions.,summarize,train
+I'm confused about the part on overfitting.,explain,train
+Create a short quiz about neural networks.,quiz,train
+Can you explain the idea behind attention mechanisms?,explain,train
+Contrast dropout with batch normalization.,compare,train
+Give me a true or false exercise on gradient descent.,quiz,train
+Break down the concept of attention mechanisms for me.,explain,train
+Explain the trade-offs between a batch and an epoch.,compare,train
+Condense my notes on self-attention into one paragraph.,summarize,train
+Why do we need convolutional neural networks?,explain,train
+Turn the material on optimizers into bullet points.,summarize,train
+Create brief revision notes on activation functions.,summarize,train
+Can I practice neural networks with some MCQs?,quiz,train
+Explain the trade-offs between CNNs and RNNs.,compare,train
+Can you summarize self-attention in five lines?,summarize,train
+I want to test myself on LSTMs.,quiz,train
+Summarize the lecture on autoencoders.,summarize,train
+How are dropout and batch normalization similar?,compare,train
+Can you compare transformers with RNNs in a table?,compare,train
+How does GANs differ from VAEs?,compare,train
+Ask me about neural networks one question at a time.,quiz,train
+Explain CNNs in plain English.,explain,train
+Ask me five questions about LSTMs.,quiz,train
+Outline the main ideas in the section on neural networks.,summarize,train
+Can you summarize neural networks in five lines?,summarize,train
+Prepare a set of exam questions about word embeddings.,quiz,train
+Could you illustrate GANs with a real application?,explain,train
+Walk me through LSTMs step by step.,explain,train
+List the key points from the slides on convolutional neural networks.,summarize,train
+Condense my notes on gradient descent into one paragraph.,summarize,train
+Create brief revision notes on transformers.,summarize,train
+Can I practice word embeddings with some MCQs?,quiz,train
+Give me a short summary of optimizers.,summarize,train
+Generate multiple choice questions on activation functions.,quiz,train
+training loss vs validation loss: which one should I use?,compare,train
+Compare bias and variance.,compare,train
+Quiz me on neural networks.,quiz,train
+What does the term transfer learning mean?,explain,train
+Quiz me on autoencoders.,quiz,train
+What do dropout and batch normalization have in common?,compare,train
+Compare fine-tuning and feature extraction.,compare,train
+padding vs striding: which one should I use?,compare,train
+What do CNNs and RNNs have in common?,compare,train
+Help me understand batch normalization.,explain,train
+Create brief revision notes on backpropagation.,summarize,train
+When should I choose CNNs over RNNs?,compare,train
+How does MSE differ from MAE?,compare,train
+Break down the concept of backpropagation for me.,explain,train
+Generate multiple choice questions on self-attention.,quiz,train
+When should I choose softmax over sigmoid?,compare,train
+Create a short quiz about transformers.,quiz,train
+Help me understand attention mechanisms.,explain,train
+What are the main takeaways from convolutional neural networks?,summarize,train
+Break down the concept of transfer learning for me.,explain,train
+Why do we need overfitting?,explain,train
+Give me a concise overview of loss functions.,summarize,train
+Condense my notes on RNNs into one paragraph.,summarize,train
+Recap the chapter on dropout for me.,summarize,train
+When should I choose training loss over validation loss?,compare,train
+Shorten the reading on gradient descent.,summarize,train
+How would you describe backpropagation to a beginner?,explain,train
+Make a mock exam covering convolutional neural networks.,quiz,train
+How would you describe pooling to a beginner?,explain,train
+Show me dropout and batch normalization side by side.,compare,train
+Generate multiple choice questions on regularization.,quiz,train
+Test my knowledge of GANs.,quiz,train
+What does the term word embeddings mean?,explain,train
+What are the main takeaways from transfer learning?,summarize,train
+Check my understanding of dropout.,quiz,train
+Can you compare training loss with validation loss in a table?,compare,train
+Give me a quick recap of loss functions.,summarize,train
+Give me a true or false exercise on dropout.,quiz,train
+Give me a concise overview of gradient descent.,summarize,train
+What are the main takeaways from backpropagation?,summarize,train
+Test my knowledge of neural networks.,quiz,train
+Show me how self-attention works in practice.,explain,train
+Turn the material on activation functions into bullet points.,summarize,train
+Create brief revision notes on deep learning.,summarize,train
+Show me a batch and an epoch side by side.,compare,train
+I want to test myself on deep learning.,quiz,train
+Ask me five questions about GANs.,quiz,train
+Teach me the basics of GANs.,explain,train
+What are the main takeaways from optimizers?,summarize,train
+What is the difference between softmax and sigmoid?,compare,train
+Give me a comparison of CNNs and RNNs.,compare,train
+How does dropout differ from batch normalization?,compare,train
+What are the pros and cons of padding versus striding?,compare,train
+Condense my notes on convolutional neural networks into one paragraph.,summarize,train
+Recap the chapter on transformers for me.,summarize,train
+Quiz me on word embeddings.,quiz,train
+Give me an intuitive example of transformers.,explain,train
+When should I choose ReLU over sigmoid?,compare,train
+When should I choose a perceptron over an MLP?,compare,train
+Give me a practice test on deep learning.,quiz,train
+I don't understand activation functions yet.,explain,train
+How are gradient descent and stochastic gradient descent similar?,compare,train
+Test my knowledge of data augmentation.,quiz,train
+Explain transformers in plain English.,explain,train
+Give me a comparison of precision and recall.,compare,train
+Shorten the reading on RNNs.,summarize,train
+What does the term recurrent neural networks mean?,explain,train
+Why do we need self-attention?,explain,train
+How are attention and self-attention similar?,compare,train
+Give me a quick recap of transfer learning.,summarize,train
+Explain the trade-offs between tanh and ReLU.,compare,train
+Challenge me with a hard question on recurrent neural networks.,quiz,train
+Give me a comparison of training loss and validation loss.,compare,train
+Give me an intuitive example of self-attention.,explain,train
+Outline the main ideas in the section on regularization.,summarize,train
+gradient descent vs stochastic gradient descent: which one should I use?,compare,train
+Give me a short summary of self-attention.,summarize,train
+Explain the trade-offs between supervised learning and unsupervised learning.,compare,train
+Walk me through self-attention step by step.,explain,train
+Give me a practice test on GANs.,quiz,train
+Give me a concise overview of convolutional neural networks.,summarize,train
+Condense my notes on GANs into one paragraph.,summarize,train
+How would you describe convolutional neural networks to a beginner?,explain,train
+Can you explain the idea behind deep learning?,explain,train
+Ask me about batch normalization one question at a time.,quiz,train
+How are a batch and an epoch similar?,compare,train
+Could you illustrate backpropagation with a real application?,explain,train
+Show me training loss and validation loss side by side.,compare,train
+Why do we need transformers?,explain,train
+List the differences between LSTMs and GRUs.,compare,train
+Extract the highlights of the lesson on LSTMs.,summarize,train
+Why do we need pooling?,explain,train
+Test my knowledge of overfitting.,quiz,train
+Generate multiple choice questions on LSTMs.,quiz,train
+Help me understand CNNs.,explain,train
+I'm confused about the part on data augmentation.,explain,train
+Give me a concise overview of activation functions.,summarize,train
+Give me a concise overview of neural networks.,summarize,train
+Can I practice activation functions with some MCQs?,quiz,train
+Recap the chapter on gradient descent for me.,summarize,train
+Break down the concept of pooling for me.,explain,train
+Help me understand GANs.,explain,train
+Shorten the reading on self-attention.,summarize,train
+What does the term neural networks mean?,explain,train
+Test my knowledge of backpropagation.,quiz,train
+Ask me five questions about pooling.,quiz,train
+Ask me five questions about word embeddings.,quiz,train
+List the differences between attention and self-attention.,compare,train
+Can you compare bias with variance in a table?,compare,train
+Could you illustrate data augmentation with a real application?,explain,train
+Extract the highlights of the lesson on loss functions.,summarize,train
+Make a mock exam covering CNNs.,quiz,train
+What are the main takeaways from gradient descent?,summarize,train
+Explain the trade-offs between GANs and VAEs.,compare,train
+I'm confused about the part on attention mechanisms.,explain,train
+Shorten the reading on CNNs.,summarize,train
+Turn the material on RNNs into bullet points.,summarize,train
+Outline the main ideas in the section on data augmentation.,summarize,train
+Ask me five questions about attention mechanisms.,quiz,train
+Give me a comparison of supervised learning and unsupervised learning.,compare,train
+Could you illustrate pooling with a real application?,explain,train
+Break down the concept of data augmentation for me.,explain,train
+Show me how GANs works in practice.,explain,train
+Explain convolutional neural networks in plain English.,explain,train
+Make a mock exam covering backpropagation.,quiz,train
+Create brief revision notes on GANs.,summarize,train
+Give me a short summary of pooling.,summarize,train
+Show me how dropout works in practice.,explain,train
+Outline the main ideas in the section on batch normalization.,summarize,train
+Give me a concise overview of transformers.,summarize,train
+What are the pros and cons of bias versus variance?,compare,train
+Test my knowledge of loss functions.,quiz,train
+Extract the highlights of the lesson on data augmentation.,summarize,train
+How are transformers and RNNs similar?,compare,train
+Can I practice LSTMs with some MCQs?,quiz,train
+I want to test myself on gradient descent.,quiz,train
+Give me an intuitive example of RNNs.,explain,train
+How are padding and striding similar?,compare,train
+Create brief revision notes on optimizers.,summarize,train
+Show me how gradient descent works in practice.,explain,train
+Quiz me on LSTMs.,quiz,train
+Give me a short summary of word embeddings.,summarize,train
+a batch vs an epoch: which one should I use?,compare,train
+Can you compare gradient descent with stochastic gradient descent in a table?,compare,train
+Extract the highlights of the lesson on batch normalization.,summarize,train
+Show me how loss functions works in practice.,explain,train
+Give me a quick recap of overfitting.,summarize,train
+Show me how batch normalization works in practice.,explain,train
+Create a short quiz about word embeddings.,quiz,train
+Teach me the basics of gradient descent.,explain,train
+Make a mock exam covering data augmentation.,quiz,train
+Extract the highlights of the lesson on attention mechanisms.,summarize,train
+When should I choose gradient descent over stochastic gradient descent?,compare,train
+Show me classification and regression side by side.,compare,train
+Show me transformers and RNNs side by side.,compare,train
+Extract the highlights of the lesson on transformers.,summarize,train
+Challenge me with a hard question on regularization.,quiz,train
+List the key points from the slides on loss functions.,summarize,train
+Summarize the lecture on deep learning.,summarize,train
+How does a batch differ from an epoch?,compare,train
+Extract the highlights of the lesson on GANs.,summarize,train
+Ask me about transformers one question at a time.,quiz,train
+Test my knowledge of activation functions.,quiz,train
+Create a short quiz about GANs.,quiz,train
+Quiz me on backpropagation.,quiz,train
+Create brief revision notes on recurrent neural networks.,summarize,train
+Generate multiple choice questions on convolutional neural networks.,quiz,train
+Recap the chapter on batch normalization for me.,summarize,train
+What do fine-tuning and feature extraction have in common?,compare,train
+Can you compare GANs with VAEs in a table?,compare,train
+How does padding differ from striding?,compare,train
+Can you explain the idea behind CNNs?,explain,train
+How would you describe autoencoders to a beginner?,explain,train
+Give me an intuitive example of overfitting.,explain,train
+Outline the main ideas in the section on pooling.,summarize,train
+Can I practice RNNs with some MCQs?,quiz,train
+Can you summarize overfitting in five lines?,summarize,train
+Ask me about optimizers one question at a time.,quiz,train
+Give me a quick recap of neural networks.,summarize,train
+Turn the material on CNNs into bullet points.,summarize,train
+List the key points from the slides on RNNs.,summarize,train
+Show me how RNNs works in practice.,explain,train
+Ask me five questions about transformers.,quiz,train
+I want to test myself on transformers.,quiz,train
+Summarize the lecture on backpropagation.,summarize,train
+List the key points from the slides on overfitting.,summarize,train
+Turn the material on autoencoders into bullet points.,summarize,train
+I don't understand GANs yet.,explain,train
+Prepare a set of exam questions about GANs.,quiz,train
+Can you compare dropout with batch normalization in a table?,compare,train
+Outline the main ideas in the section on overfitting.,summarize,train
+Give me an intuitive example of batch normalization.,explain,train
+I want to test myself on RNNs.,quiz,train
+Check my understanding of neural networks.,quiz,train
+What do precision and recall have in common?,compare,train
+Can you explain the idea behind backpropagation?,explain,train
+I'm confused about the part on regularization.,explain,train
+Recap the chapter on self-attention for me.,summarize,train
+Make a mock exam covering LSTMs.,quiz,train
+Extract the highlights of the lesson on CNNs.,summarize,train
+Give me a short summary of activation functions.,summarize,train
+Give me a quick recap of RNNs.,summarize,train
+Shorten the reading on transfer learning.,summarize,train
+Summarize the lecture on activation functions.,summarize,train
+Challenge me with a hard question on loss functions.,quiz,train
+Give me a practice test on loss functions.,quiz,train
+Walk me through RNNs step by step.,explain,train
+Ask me about pooling one question at a time.,quiz,train
+When should I choose attention over self-attention?,compare,train
+I'm confused about the part on GANs.,explain,train
+Give me a short summary of dropout.,summarize,train
+Give me an intuitive example of deep learning.,explain,train
+Extract the highlights of the lesson on convolutional neural networks.,summarize,train
+Explain self-attention in plain English.,explain,train
+How are L1 regularization and L2 regularization similar?,compare,train
+Why do we need dropout?,explain,train
+Check my understanding of optimizers.,quiz,train
+Ask me five questions about regularization.,quiz,train
+Generate multiple choice questions on pooling.,quiz,train
+Show me how word embeddings works in practice.,explain,train
+Summarize the lecture on dropout.,summarize,train
+Contrast a perceptron with an MLP.,compare,train
+Give me a comparison of ReLU and sigmoid.,compare,train
+Generate multiple choice questions on GANs.,quiz,train
+Can you compare L1 regularization with L2 regularization in a table?,compare,train
+Why do we need gradient descent?,explain,train
+What is the difference between precision and recall?,compare,train
+Check my understanding of attention mechanisms.,quiz,train
+Give me a comparison of max pooling and average pooling.,compare,train
+Check my understanding of data augmentation.,quiz,train
+Can you summarize loss functions in five lines?,summarize,train
+How does attention differ from self-attention?,compare,train
+Quiz me on data augmentation.,quiz,train
+Ask me five questions about transfer learning.,quiz,train
+Explain the trade-offs between encoders and decoders.,compare,train
+How would you describe neural networks to a beginner?,explain,train
+How would you describe attention mechanisms to a beginner?,explain,train
+Ask me about GANs one question at a time.,quiz,train
+Test my knowledge of gradient descent.,quiz,train
+Check my understanding of activation functions.,quiz,train
+Extract the highlights of the lesson on autoencoders.,summarize,train
+List the differences between classification and regression.,compare,train
+Give me a short summary of RNNs.,summarize,train
+Challenge me with a hard question on backpropagation.,quiz,train
+Ask me five questions about recurrent neural networks.,quiz,train
+List the differences between a batch and an epoch.,compare,train
+tanh vs ReLU: which one should I use?,compare,train
+Test my knowledge of attention mechanisms.,quiz,train
+Give me an intuitive example of dropout.,explain,train
+Can you explain the idea behind convolutional neural networks?,explain,train
+Give me a short summary of deep learning.,summarize,train
+Can I practice gradient descent with some MCQs?,quiz,train
+Give me an intuitive example of transfer learning.,explain,train
+Generate multiple choice questions on transformers.,quiz,train
+Ask me five questions about overfitting.,quiz,train
+Prepare a set of exam questions about self-attention.,quiz,train
+What does the term loss functions mean?,explain,train
+Check my understanding of autoencoders.,quiz,train
+Why do we need optimizers?,explain,train
+Challenge me with a hard question on gradient descent.,quiz,train
+How does Adam differ from SGD?,compare,train
+What does the term dropout mean?,explain,train
+Test my knowledge of optimizers.,quiz,train
+Give me a concise overview of autoencoders.,summarize,train
+Prepare a set of exam questions about deep learning.,quiz,train
+List the differences between tanh and ReLU.,compare,train
+Quiz me on self-attention.,quiz,train
+Could you illustrate autoencoders with a real application?,explain,train
+How does ReLU differ from sigmoid?,compare,train
+List the key points from the slides on transformers.,summarize,train
+Create a short quiz about batch normalization.,quiz,train
+What is the difference between ReLU and sigmoid?,compare,train
+Create a short quiz about RNNs.,quiz,train
+Give me a concise overview of transfer learning.,summarize,train
+Help me understand autoencoders.,explain,train
+How would you describe GANs to a beginner?,explain,train
+Check my understanding of transformers.,quiz,train
+Show me how backpropagation works in practice.,explain,train
+Can you compare CNNs with RNNs in a table?,compare,train
+Walk me through neural networks step by step.,explain,train
+Show me how transformers works in practice.,explain,train
+How does LSTMs differ from GRUs?,compare,train
+What do GANs and VAEs have in common?,compare,train
+What do tanh and ReLU have in common?,compare,train
+Check my understanding of convolutional neural networks.,quiz,train
+Can I practice attention mechanisms with some MCQs?,quiz,train
+What do attention and self-attention have in common?,compare,train
+Recap the chapter on GANs for me.,summarize,train
+How would you describe optimizers to a beginner?,explain,train
+Extract the highlights of the lesson on dropout.,summarize,train
+Explain batch normalization in plain English.,explain,train
+Help me understand pooling.,explain,train
+Create brief revision notes on loss functions.,summarize,train
+How does gradient descent differ from stochastic gradient descent?,compare,train
+Give me a comparison of GANs and VAEs.,compare,train
+I don't understand attention mechanisms yet.,explain,train
+Explain the trade-offs between transformers and RNNs.,compare,train
+What do classification and regression have in common?,compare,train
+I want to test myself on autoencoders.,quiz,train
+Recap the chapter on pooling for me.,summarize,train
+Give me a short summary of loss functions.,summarize,train
+Quiz me on gradient descent.,quiz,train
+List the key points from the slides on transfer learning.,summarize,train
+Outline the main ideas in the section on gradient descent.,summarize,train
+Create brief revision notes on batch normalization.,summarize,train
+Give me a comparison of bias and variance.,compare,train
+Could you illustrate overfitting with a real application?,explain,train
+Why do we need GANs?,explain,train
+Give me a comparison of dropout and batch normalization.,compare,train
+Break down the concept of convolutional neural networks for me.,explain,train
+Could you illustrate word embeddings with a real application?,explain,train
+Turn the material on LSTMs into bullet points.,summarize,train
+Explain loss functions in plain English.,explain,train
+Turn the material on overfitting into bullet points.,summarize,train
+What are the pros and cons of supervised learning versus unsupervised learning?,compare,train
+How are precision and recall similar?,compare,train
+Outline the main ideas in the section on dropout.,summarize,train
+Test my knowledge of transfer learning.,quiz,train
+Give me a quick recap of convolutional neural networks.,summarize,train
+What is the difference between overfitting and underfitting?,compare,train
+Quiz me on regularization.,quiz,train
+How would you describe RNNs to a beginner?,explain,train
+transformers vs RNNs: which one should I use?,compare,train
+I want to test myself on GANs.,quiz,train
+List the key points from the slides on GANs.,summarize,train
+What does the term convolutional neural networks mean?,explain,train
+Could you illustrate attention mechanisms with a real application?,explain,train
+Give me a true or false exercise on LSTMs.,quiz,train
+Explain overfitting in plain English.,explain,train
+Teach me the basics of neural networks.,explain,train
+How does L1 regularization differ from L2 regularization?,compare,train
+Give me a true or false exercise on GANs.,quiz,train
+Turn the material on regularization into bullet points.,summarize,train
+How would you describe data augmentation to a beginner?,explain,train
+When should I choose padding over striding?,compare,train
+List the differences between precision and recall.,compare,train
+Condense my notes on LSTMs into one paragraph.,summarize,train
+Give me a concise overview of data augmentation.,summarize,train
+Give me a short summary of data augmentation.,summarize,train
+Recap the chapter on activation functions for me.,summarize,train
+Give me a concise overview of deep learning.,summarize,train
+Compare softmax and sigmoid.,compare,train
+Make a mock exam covering dropout.,quiz,train
+What does the term optimizers mean?,explain,train
+Help me understand transfer learning.,explain,train
+Give me a quick recap of attention mechanisms.,summarize,train
+Why do we need CNNs?,explain,train
+Generate multiple choice questions on recurrent neural networks.,quiz,train
+Condense my notes on transfer learning into one paragraph.,summarize,train
+Teach me the basics of regularization.,explain,train
+Teach me the basics of pooling.,explain,train
+Can you summarize transformers in five lines?,summarize,train
+What does the term regularization mean?,explain,train
+I want to test myself on pooling.,quiz,train
+I don't understand loss functions yet.,explain,train
+Show me how deep learning works in practice.,explain,train
+Can you compare classification with regression in a table?,compare,train
+I want to test myself on attention mechanisms.,quiz,train
+Prepare a set of exam questions about recurrent neural networks.,quiz,train
+I don't understand gradient descent yet.,explain,train
+I don't understand optimizers yet.,explain,train
+Give me a concise overview of optimizers.,summarize,train
+How does tanh differ from ReLU?,compare,train
+What is the difference between GANs and VAEs?,compare,train
+I don't understand overfitting yet.,explain,train
+List the key points from the slides on CNNs.,summarize,train
+Turn the material on batch normalization into bullet points.,summarize,train
+Can you summarize LSTMs in five lines?,summarize,train
+Show me how optimizers works in practice.,explain,train
+Prepare a set of exam questions about RNNs.,quiz,train
+Show me tanh and ReLU side by side.,compare,train
+Outline the main ideas in the section on activation functions.,summarize,train
+Give me a true or false exercise on transfer learning.,quiz,train
+Recap the chapter on data augmentation for me.,summarize,train
+Give me a practice test on self-attention.,quiz,train
+Explain attention mechanisms in plain English.,explain,train
+Give me a practice test on recurrent neural networks.,quiz,train
+I'm confused about the part on word embeddings.,explain,train
+When should I choose encoders over decoders?,compare,train
+max pooling vs average pooling: which one should I use?,compare,train
+List the key points from the slides on word embeddings.,summarize,train
+Prepare a set of exam questions about autoencoders.,quiz,train
+Contrast encoders with decoders.,compare,train
+Generate multiple choice questions on batch normalization.,quiz,train
+I'm confused about the part on pooling.,explain,train
+Condense my notes on activation functions into one paragraph.,summarize,train
+What are the pros and cons of L1 regularization versus L2 regularization?,compare,train
+Can you explain the idea behind transformers?,explain,train
+What is the difference between training loss and validation loss?,compare,train
+I don't understand backpropagation yet.,explain,train
+Could you illustrate convolutional neural networks with a real application?,explain,train
+List the differences between ReLU and sigmoid.,compare,train
+Can I practice batch normalization with some MCQs?,quiz,train
+What does the term attention mechanisms mean?,explain,train
+Give me a quick recap of GANs.,summarize,train
+Give me a true or false exercise on deep learning.,quiz,train
+Contrast classification with regression.,compare,train
+Can you summarize convolutional neural networks in five lines?,summarize,train
+How are a perceptron and an MLP similar?,compare,train
+Break down the concept of word embeddings for me.,explain,train
+Can I practice data augmentation with some MCQs?,quiz,train
+Give me a comparison of LSTMs and GRUs.,compare,train
+Contrast LSTMs with GRUs.,compare,train
+Can you summarize optimizers in five lines?,summarize,train
+Give me a quick recap of activation functions.,summarize,train
+Could you illustrate neural networks with a real application?,explain,train
+Extract the highlights of the lesson on overfitting.,summarize,train
+Ask me five questions about self-attention.,quiz,train
+I don't understand self-attention yet.,explain,train
+Could you illustrate recurrent neural networks with a real application?,explain,train
+I don't understand autoencoders yet.,explain,train
+Challenge me with a hard question on transfer learning.,quiz,train
+Generate multiple choice questions on loss functions.,quiz,train
+Make a mock exam covering optimizers.,quiz,train
+Create a short quiz about convolutional neural networks.,quiz,train
+Check my understanding of batch normalization.,quiz,train
+Give me a comparison of overfitting and underfitting.,compare,train
+Give me an intuitive example of data augmentation.,explain,train
+Can you summarize regularization in five lines?,summarize,train
+Generate multiple choice questions on dropout.,quiz,train
+Contrast precision with recall.,compare,train
+Condense my notes on deep learning into one paragraph.,summarize,train
+Challenge me with a hard question on data augmentation.,quiz,train
+Contrast max pooling with average pooling.,compare,train
+How does transformers differ from RNNs?,compare,train
+How would you describe CNNs to a beginner?,explain,train
+Show me bias and variance side by side.,compare,train
+List the key points from the slides on LSTMs.,summarize,train
+Prepare a set of exam questions about overfitting.,quiz,train
+Create brief revision notes on CNNs.,summarize,train
+Condense my notes on word embeddings into one paragraph.,summarize,train
+Compare ReLU and sigmoid.,compare,train
+Contrast gradient descent with stochastic gradient descent.,compare,train
+Extract the highlights of the lesson on recurrent neural networks.,summarize,train
+Walk me through regularization step by step.,explain,train
+Teach me the basics of LSTMs.,explain,train
+What are the main takeaways from data augmentation?,summarize,train
+I don't understand CNNs yet.,explain,train
+Teach me the basics of CNNs.,explain,train
+Explain regularization in plain English.,explain,train
+Give me a comparison of MSE and MAE.,compare,train
+What are the main takeaways from RNNs?,summarize,train
+List the differences between L1 regularization and L2 regularization.,compare,train
+Can you explain the idea behind data augmentation?,explain,train
+Extract the highlights of the lesson on optimizers.,summarize,train
+Teach me the basics of transfer learning.,explain,train
+What are the main takeaways from autoencoders?,summarize,train
+Give me a quick recap of batch normalization.,summarize,train
+Why do we need deep learning?,explain,train
+Can I practice self-attention with some MCQs?,quiz,train
+Compare L1 regularization and L2 regularization.,compare,train
+Check my understanding of deep learning.,quiz,train
+Test my knowledge of regularization.,quiz,train
+When should I choose GANs over VAEs?,compare,train
+Give me a concise overview of LSTMs.,summarize,train
+Give me a short summary of GANs.,summarize,train
+What do a batch and an epoch have in common?,compare,train
+List the key points from the slides on dropout.,summarize,train
+Make a mock exam covering loss functions.,quiz,train
+Can you compare max pooling with average pooling in a table?,compare,train
+When should I choose transformers over RNNs?,compare,train
+I'm confused about the part on LSTMs.,explain,train
+List the differences between CNNs and RNNs.,compare,train
+Challenge me with a hard question on neural networks.,quiz,train
+How would you describe word embeddings to a beginner?,explain,train
+How would you describe batch normalization to a beginner?,explain,train
+Can you compare fine-tuning with feature extraction in a table?,compare,train
+Teach me the basics of loss functions.,explain,train
+Prepare a set of exam questions about CNNs.,quiz,train
+Give me an intuitive example of convolutional neural networks.,explain,train
+Explain the trade-offs between MSE and MAE.,compare,train
+What are the pros and cons of LSTMs versus GRUs?,compare,train
+Condense my notes on data augmentation into one paragraph.,summarize,train
+I don't understand data augmentation yet.,explain,train
+Condense my notes on pooling into one paragraph.,summarize,train
+Give me a concise overview of attention mechanisms.,summarize,train
+Create a short quiz about data augmentation.,quiz,train
+Why do we need attention mechanisms?,explain,train
+Can you explain the idea behind regularization?,explain,train
+Ask me about convolutional neural networks one question at a time.,quiz,train
+Shorten the reading on LSTMs.,summarize,train
+What do LSTMs and GRUs have in common?,compare,train
+Explain recurrent neural networks in plain English.,explain,train
+Can you compare encoders with decoders in a table?,compare,train
+What is the difference between dropout and batch normalization?,compare,train
+I'm confused about the part on transformers.,explain,train
+Test my knowledge of pooling.,quiz,train
+When should I choose LSTMs over GRUs?,compare,train
+What are the pros and cons of ReLU versus sigmoid?,compare,train
+How are CNNs and RNNs similar?,compare,train
+Turn the material on GANs into bullet points.,summarize,train
+Could you illustrate optimizers with a real application?,explain,train
+I want to test myself on regularization.,quiz,train
+Summarize the lecture on pooling.,summarize,train
+I want to test myself on convolutional neural networks.,quiz,train
+Recap the chapter on regularization for me.,summarize,train
+Explain transfer learning in plain English.,explain,train
+Give me a true or false exercise on attention mechanisms.,quiz,train
+Show me how neural networks works in practice.,explain,train
+Check my understanding of pooling.,quiz,train
+Turn the material on recurrent neural networks into bullet points.,summarize,train
+What are the pros and cons of MSE versus MAE?,compare,train
+Give me a comparison of tanh and ReLU.,compare,train
+a perceptron vs an MLP: which one should I use?,compare,train
+Can you compare a perceptron with an MLP in a table?,compare,train
+Why do we need activation functions?,explain,train
+Explain neural networks in plain English.,explain,train
+List the differences between overfitting and underfitting.,compare,train
+Give me a quick recap of regularization.,summarize,train
+Can you compare overfitting with underfitting in a table?,compare,train
+Challenge me with a hard question on dropout.,quiz,train
+Show me softmax and sigmoid side by side.,compare,train
+Give me a practice test on transfer learning.,quiz,train
+Give me a practice test on LSTMs.,quiz,train
+Teach me the basics of transformers.,explain,train
+Show me gradient descent and stochastic gradient descent side by side.,compare,train
+What are the pros and cons of classification versus regression?,compare,train
+I'm confused about the part on gradient descent.,explain,train
+Show me how LSTMs works in practice.,explain,train
+Could you illustrate self-attention with a real application?,explain,train
+Help me understand RNNs.,explain,train
+Give me an intuitive example of GANs.,explain,train
+Ask me about autoencoders one question at a time.,quiz,train
+I want to test myself on data augmentation.,quiz,train
+Break down the concept of dropout for me.,explain,train
+encoders vs decoders: which one should I use?,compare,train
+Create a short quiz about loss functions.,quiz,train
+Ask me five questions about optimizers.,quiz,train
+Contrast softmax with sigmoid.,compare,train
+Check my understanding of gradient descent.,quiz,train
+Contrast padding with striding.,compare,train
+Recap the chapter on LSTMs for me.,summarize,train
+What is the difference between Adam and SGD?,compare,train
+What are the pros and cons of Adam versus SGD?,compare,train
+Give me a quick recap of transformers.,summarize,train
+What are the pros and cons of attention versus self-attention?,compare,train
+Recap the chapter on optimizers for me.,summarize,train
+Break down the concept of optimizers for me.,explain,train
+Give me a true or false exercise on regularization.,quiz,train
+Ask me five questions about autoencoders.,quiz,train
+Ask me about deep learning one question at a time.,quiz,train
+List the key points from the slides on autoencoders.,summarize,train
+Give me a concise overview of overfitting.,summarize,train
+How does encoders differ from decoders?,compare,train
+List the key points from the slides on batch normalization.,summarize,train
+Teach me the basics of autoencoders.,explain,train
+Recap the chapter on neural networks for me.,summarize,train
+Ask me five questions about RNNs.,quiz,train
+Give me a concise overview of RNNs.,summarize,train
+What are the pros and cons of encoders versus decoders?,compare,train
+What are the main takeaways from overfitting?,summarize,train
+I don't understand regularization yet.,explain,train
+Shorten the reading on regularization.,summarize,train
+List the key points from the slides on self-attention.,summarize,train
+List the differences between fine-tuning and feature extraction.,compare,train
+GANs vs VAEs: which one should I use?,compare,train
+Create brief revision notes on gradient descent.,summarize,train
+Give me a practice test on gradient descent.,quiz,train
+Give me a true or false exercise on RNNs.,quiz,train
+I'm confused about the part on activation functions.,explain,train
+What are the pros and cons of softmax versus sigmoid?,compare,train
+Can you compare attention with self-attention in a table?,compare,train
+Summarize the lecture on convolutional neural networks.,summarize,train
+CNNs vs RNNs: which one should I use?,compare,train
+What do padding and striding have in common?,compare,train
+Teach me the basics of RNNs.,explain,train
+Recap the chapter on RNNs for me.,summarize,train
+List the key points from the slides on attention mechanisms.,summarize,train
+Create a short quiz about gradient descent.,quiz,train
+Test my knowledge of dropout.,quiz,train
+I'm confused about the part on dropout.,explain,train
+Create a short quiz about deep learning.,quiz,train
+LSTMs vs GRUs: which one should I use?,compare,train
+Give me a true or false exercise on backpropagation.,quiz,train
+Give me a comparison of fine-tuning and feature extraction.,compare,train
+Give me a comparison of L1 regularization and L2 regularization.,compare,train
+Could you illustrate transfer learning with a real application?,explain,train
+What are the pros and cons of training loss versus validation loss?,compare,train
+What does the term LSTMs mean?,explain,train
+Outline the main ideas in the section on optimizers.,summarize,train
+What are the main takeaways from loss functions?,summarize,train
+Help me understand data augmentation.,explain,train
+Teach me the basics of optimizers.,explain,train
+Can you summarize data augmentation in five lines?,summarize,train
+Contrast training loss with validation loss.,compare,train
+Create a short quiz about pooling.,quiz,train
+How are tanh and ReLU similar?,compare,train
+When should I choose classification over regression?,compare,train
+Turn the material on convolutional neural networks into bullet points.,summarize,train
+List the differences between max pooling and average pooling.,compare,train
+What does the term GANs mean?,explain,train
+Give me a practice test on convolutional neural networks.,quiz,train
+How would you describe transformers to a beginner?,explain,train
+Can you compare MSE with MAE in a table?,compare,train
+Give me a true or false exercise on pooling.,quiz,train
+Help me understand LSTMs.,explain,train
+Recap the chapter on loss functions for me.,summarize,train
+What do encoders and decoders have in common?,compare,train
+Quiz me on attention mechanisms.,quiz,train
+Create a short quiz about autoencoders.,quiz,train
+Give me an intuitive example of neural networks.,explain,train
+Give me a practice test on backpropagation.,quiz,train
+Give me an intuitive example of regularization.,explain,train
+What are the pros and cons of a batch versus an epoch?,compare,train
+Extract the highlights of the lesson on regularization.,summarize,train
+List the key points from the slides on pooling.,summarize,train
+Show me how data augmentation works in practice.,explain,train
+Give me a comparison of softmax and sigmoid.,compare,train
+Extract the highlights of the lesson on RNNs.,summarize,train
+Make a mock exam covering pooling.,quiz,train
+I'm confused about the part on recurrent neural networks.,explain,train
+Explain LSTMs in plain English.,explain,train
+Create brief revision notes on overfitting.,summarize,train
+Show me precision and recall side by side.,compare,train
+Can I practice overfitting with some MCQs?,quiz,train
+What are the main takeaways from recurrent neural networks?,summarize,train
+Make a mock exam covering activation functions.,quiz,train
+What are the pros and cons of fine-tuning versus feature extraction?,compare,train
+Explain the trade-offs between max pooling and average pooling.,compare,train
+Give me a short summary of batch normalization.,summarize,train
+List the differences between a perceptron and an MLP.,compare,train
+Walk me through attention mechanisms step by step.,explain,train
+What do training loss and validation loss have in common?,compare,train
+I want to test myself on activation functions.,quiz,train
+Condense my notes on recurrent neural networks into one paragraph.,summarize,train
+List the key points from the slides on deep learning.,summarize,train
+Give me an intuitive example of loss functions.,explain,train
+Walk me through GANs step by step.,explain,train
+Walk me through pooling step by step.,explain,train
+Make a mock exam covering regularization.,quiz,train
+Show me L1 regularization and L2 regularization side by side.,compare,train
+Give me an intuitive example of backpropagation.,explain,train
+What is the difference between tanh and ReLU?,compare,train
+What are the pros and cons of GANs versus VAEs?,compare,train
+Could you illustrate activation functions with a real application?,explain,train
+Break down the concept of autoencoders for me.,explain,train
+What are the main takeaways from batch normalization?,summarize,train
+Give me a quick recap of recurrent neural networks.,summarize,train
+Create brief revision notes on LSTMs.,summarize,train
+Walk me through recurrent neural networks step by step.,explain,train
+Why do we need backpropagation?,explain,train
+L1 regularization vs L2 regularization: which one should I use?,compare,train
+Boil the lecture on batch normalization down to three ideas.,summarize,validation
+What should I remember from the chapter on self-attention?,summarize,validation
+Distinguish between padding and striding using examples.,compare,validation
+Set a timed assessment on LSTMs.,quiz,validation
+Where do CNNs and RNNs overlap?,compare,validation
+Give me the essentials of activation functions in one minute.,summarize,validation
+What is the intuition behind data augmentation?,explain,validation
+Distinguish between a perceptron and an MLP using examples.,compare,validation
+What should I remember from the chapter on convolutional neural networks?,summarize,validation
+Give me a detailed explanation of word embeddings.,explain,validation
+Boil the lecture on transfer learning down to three ideas.,summarize,validation
+Give me the essentials of CNNs in one minute.,summarize,validation
+What should I remember from the chapter on word embeddings?,summarize,validation
+Where do encoders and decoders overlap?,compare,validation
+Boil the lecture on self-attention down to three ideas.,summarize,validation
+What should I remember from the chapter on data augmentation?,summarize,validation
+Distinguish between supervised learning and unsupervised learning using examples.,compare,validation
+Where do Adam and SGD overlap?,compare,validation
+Can you evaluate what I know about deep learning?,quiz,validation
+What should I remember from the chapter on regularization?,summarize,validation
+Can you evaluate what I know about LSTMs?,quiz,validation
+What is the intuition behind self-attention?,explain,validation
+What is the intuition behind deep learning?,explain,validation
+Give me a detailed explanation of GANs.,explain,validation
+Write three problems on convolutional neural networks for me to solve.,quiz,validation
+Where do a perceptron and an MLP overlap?,compare,validation
+What is the intuition behind optimizers?,explain,validation
+What is the intuition behind transformers?,explain,validation
+Give me a detailed explanation of backpropagation.,explain,validation
+Where do padding and striding overlap?,compare,validation
+Boil the lecture on backpropagation down to three ideas.,summarize,validation
+Give me a detailed explanation of attention mechanisms.,explain,validation
+Can you clarify the section on gradient descent?,explain,validation
+What is the intuition behind autoencoders?,explain,validation
+Can you evaluate what I know about word embeddings?,quiz,validation
+Can you evaluate what I know about recurrent neural networks?,quiz,validation
+Give me a detailed explanation of overfitting.,explain,validation
+Can you clarify the section on activation functions?,explain,validation
+Can you evaluate what I know about gradient descent?,quiz,validation
+How can I tell max pooling apart from average pooling?,compare,validation
+Boil the lecture on data augmentation down to three ideas.,summarize,validation
+Boil the lecture on neural networks down to three ideas.,summarize,validation
+Can you clarify the section on autoencoders?,explain,validation
+Give me the essentials of transformers in one minute.,summarize,validation
+Set a timed assessment on deep learning.,quiz,validation
+Boil the lecture on LSTMs down to three ideas.,summarize,validation
+Where do fine-tuning and feature extraction overlap?,compare,validation
+How can I tell a perceptron apart from an MLP?,compare,validation
+Give me the essentials of GANs in one minute.,summarize,validation
+What should I remember from the chapter on recurrent neural networks?,summarize,validation
+How can I tell gradient descent apart from stochastic gradient descent?,compare,validation
+Can you clarify the section on recurrent neural networks?,explain,validation
+Write three problems on transfer learning for me to solve.,quiz,validation
+Give me the essentials of recurrent neural networks in one minute.,summarize,validation
+Give me the essentials of neural networks in one minute.,summarize,validation
+Can you clarify the section on GANs?,explain,validation
+Boil the lecture on optimizers down to three ideas.,summarize,validation
+Give me a detailed explanation of data augmentation.,explain,validation
+How can I tell encoders apart from decoders?,compare,validation
+Can you clarify the section on self-attention?,explain,validation
+Can you clarify the section on deep learning?,explain,validation
+How can I tell supervised learning apart from unsupervised learning?,compare,validation
+What should I remember from the chapter on attention mechanisms?,summarize,validation
+What should I remember from the chapter on optimizers?,summarize,validation
+Give me the essentials of dropout in one minute.,summarize,validation
+How can I tell MSE apart from MAE?,compare,validation
+Write three problems on neural networks for me to solve.,quiz,validation
+Give me a detailed explanation of gradient descent.,explain,validation
+Write three problems on word embeddings for me to solve.,quiz,validation
+Write three problems on recurrent neural networks for me to solve.,quiz,validation
+Give me the essentials of batch normalization in one minute.,summarize,validation
+Give me a detailed explanation of activation functions.,explain,validation
+What is the intuition behind CNNs?,explain,validation
+Distinguish between bias and variance using examples.,compare,validation
+Distinguish between L1 regularization and L2 regularization using examples.,compare,validation
+How can I tell training loss apart from validation loss?,compare,validation
+Set a timed assessment on transfer learning.,quiz,validation
+What is the intuition behind neural networks?,explain,validation
+Give me a detailed explanation of loss functions.,explain,validation
+Where do gradient descent and stochastic gradient descent overlap?,compare,validation
+Write three problems on optimizers for me to solve.,quiz,validation
+Can you clarify the section on LSTMs?,explain,validation
+Boil the lecture on loss functions down to three ideas.,summarize,validation
+Can you evaluate what I know about overfitting?,quiz,validation
+Where do overfitting and underfitting overlap?,compare,validation
+Where do L1 regularization and L2 regularization overlap?,compare,validation
+Where do dropout and batch normalization overlap?,compare,validation
+Set a timed assessment on GANs.,quiz,validation
+What should I remember from the chapter on GANs?,summarize,validation
+What is the intuition behind LSTMs?,explain,validation
+Can you evaluate what I know about backpropagation?,quiz,validation
+Give me a detailed explanation of convolutional neural networks.,explain,validation
+Distinguish between Adam and SGD using examples.,compare,validation
+Boil the lecture on recurrent neural networks down to three ideas.,summarize,validation
+Can you clarify the section on convolutional neural networks?,explain,validation
+What is the intuition behind backpropagation?,explain,validation
+Give me a detailed explanation of transformers.,explain,validation
+Give me the essentials of gradient descent in one minute.,summarize,validation
+Boil the lecture on autoencoders down to three ideas.,summarize,validation
+Distinguish between attention and self-attention using examples.,compare,validation
+Give me the essentials of regularization in one minute.,summarize,validation
+Distinguish between dropout and batch normalization using examples.,compare,validation
+What should I remember from the chapter on backpropagation?,summarize,validation
+What should I remember from the chapter on deep learning?,summarize,validation
+Set a timed assessment on dropout.,quiz,validation
+How can I tell Adam apart from SGD?,compare,validation
+Give me the essentials of LSTMs in one minute.,summarize,validation
+What is the intuition behind overfitting?,explain,validation
+Give me a detailed explanation of regularization.,explain,validation
+Write three problems on autoencoders for me to solve.,quiz,validation
+Give me the essentials of convolutional neural networks in one minute.,summarize,validation
+Distinguish between ReLU and sigmoid using examples.,compare,validation
+What should I remember from the chapter on CNNs?,summarize,validation
+Can you clarify the section on backpropagation?,explain,validation
+What should I remember from the chapter on overfitting?,summarize,validation
+Boil the lecture on gradient descent down to three ideas.,summarize,validation
+Can you clarify the section on word embeddings?,explain,validation
+Write three problems on batch normalization for me to solve.,quiz,validation
+Can you evaluate what I know about self-attention?,quiz,validation
+Distinguish between softmax and sigmoid using examples.,compare,validation
+What is the intuition behind activation functions?,explain,validation
+Give me a detailed explanation of autoencoders.,explain,validation
+Can you evaluate what I know about data augmentation?,quiz,validation
+Set a timed assessment on autoencoders.,quiz,validation
+Give me the essentials of transfer learning in one minute.,summarize,validation
+Give me the essentials of word embeddings in one minute.,summarize,validation
+Give me a detailed explanation of CNNs.,explain,validation
+Set a timed assessment on self-attention.,quiz,validation
+Distinguish between tanh and ReLU using examples.,compare,validation
+How can I tell classification apart from regression?,compare,validation
+How can I tell padding apart from striding?,compare,validation
+Set a timed assessment on recurrent neural networks.,quiz,validation
+How can I tell overfitting apart from underfitting?,compare,validation
+What is the intuition behind pooling?,explain,validation
+Boil the lecture on word embeddings down to three ideas.,summarize,validation
+Write three problems on overfitting for me to solve.,quiz,validation
+What should I remember from the chapter on batch normalization?,summarize,validation
+Boil the lecture on RNNs down to three ideas.,summarize,validation
+How can I tell LSTMs apart from GRUs?,compare,validation
+How can I tell transformers apart from RNNs?,compare,validation
+Write three problems on gradient descent for me to solve.,quiz,validation
+How can I tell fine-tuning apart from feature extraction?,compare,validation
+Where do MSE and MAE overlap?,compare,validation
+Where do bias and variance overlap?,compare,validation
+Where do attention and self-attention overlap?,compare,validation
+Give me the essentials of overfitting in one minute.,summarize,validation
+What is the intuition behind GANs?,explain,validation
+Can you evaluate what I know about transfer learning?,quiz,validation
+Give me a detailed explanation of recurrent neural networks.,explain,validation
+Set a timed assessment on overfitting.,quiz,validation
+Where do GANs and VAEs overlap?,compare,validation
+Can you evaluate what I know about transformers?,quiz,validation
+Can you clarify the section on overfitting?,explain,validation
+What is the intuition behind RNNs?,explain,validation
+Distinguish between a batch and an epoch using examples.,compare,validation
+Can you clarify the section on data augmentation?,explain,validation
+Set a timed assessment on transformers.,quiz,validation
+Give me a detailed explanation of transfer learning.,explain,validation
+Set a timed assessment on neural networks.,quiz,validation
+Set a timed assessment on batch normalization.,quiz,validation
+Where do ReLU and sigmoid overlap?,compare,validation
+Can you evaluate what I know about loss functions?,quiz,validation
+Write three problems on LSTMs for me to solve.,quiz,validation
+Can you evaluate what I know about neural networks?,quiz,validation
+Give me the essentials of RNNs in one minute.,summarize,validation
+Can you clarify the section on RNNs?,explain,validation
+How can I tell GANs apart from VAEs?,compare,validation
+Boil the lecture on overfitting down to three ideas.,summarize,validation
+Can you evaluate what I know about CNNs?,quiz,validation
+Distinguish between classification and regression using examples.,compare,validation
+What is the intuition behind gradient descent?,explain,validation
+Can you clarify the section on batch normalization?,explain,validation
+What should I remember from the chapter on neural networks?,summarize,validation
+Set a timed assessment on data augmentation.,quiz,validation
+Write three problems on dropout for me to solve.,quiz,validation
+Can you clarify the section on attention mechanisms?,explain,validation
+How can I tell tanh apart from ReLU?,compare,validation
+Give me the essentials of deep learning in one minute.,summarize,validation
+Distinguish between GANs and VAEs using examples.,compare,validation
+Write three problems on loss functions for me to solve.,quiz,validation
+Boil the lecture on attention mechanisms down to three ideas.,summarize,validation
+Set a timed assessment on backpropagation.,quiz,validation
+Can you clarify the section on neural networks?,explain,validation
+Distinguish between transformers and RNNs using examples.,compare,validation
+What should I remember from the chapter on dropout?,summarize,validation
+Write three problems on CNNs for me to solve.,quiz,validation
+Boil the lecture on pooling down to three ideas.,summarize,validation
+Write three problems on deep learning for me to solve.,quiz,validation
+Where do softmax and sigmoid overlap?,compare,validation
+Set a timed assessment on RNNs.,quiz,validation
+Boil the lecture on activation functions down to three ideas.,summarize,validation
+Can you evaluate what I know about optimizers?,quiz,validation
+Give me the essentials of data augmentation in one minute.,summarize,validation
+Set a timed assessment on convolutional neural networks.,quiz,validation
+Where do a batch and an epoch overlap?,compare,validation
+Give me the essentials of optimizers in one minute.,summarize,validation
+Where do max pooling and average pooling overlap?,compare,validation
+Write three problems on activation functions for me to solve.,quiz,validation
+Can you evaluate what I know about regularization?,quiz,validation
+Can you evaluate what I know about pooling?,quiz,validation
+Distinguish between overfitting and underfitting using examples.,compare,validation
+How can I tell CNNs apart from RNNs?,compare,validation
+Write three problems on attention mechanisms for me to solve.,quiz,validation
+Give me a detailed explanation of RNNs.,explain,validation
+Give me a detailed explanation of neural networks.,explain,validation
+Give me a detailed explanation of optimizers.,explain,validation
+Distinguish between fine-tuning and feature extraction using examples.,compare,validation
+Can you evaluate what I know about convolutional neural networks?,quiz,validation
+What is the intuition behind regularization?,explain,validation
+Boil the lecture on CNNs down to three ideas.,summarize,validation
+Can you clarify the section on pooling?,explain,validation
+Set a timed assessment on CNNs.,quiz,validation
+Write three problems on regularization for me to solve.,quiz,validation
+What should I remember from the chapter on activation functions?,summarize,validation
+Boil the lecture on transformers down to three ideas.,summarize,validation
+Give me a detailed explanation of self-attention.,explain,validation
+Can you evaluate what I know about GANs?,quiz,validation
+What should I remember from the chapter on transfer learning?,summarize,validation
+What should I remember from the chapter on gradient descent?,summarize,validation
+How can I tell a batch apart from an epoch?,compare,validation
+Write three problems on GANs for me to solve.,quiz,validation
+Boil the lecture on GANs down to three ideas.,summarize,validation
+What should I remember from the chapter on transformers?,summarize,validation
+Distinguish between precision and recall using examples.,compare,validation
+What should I remember from the chapter on pooling?,summarize,validation
+How can I tell bias apart from variance?,compare,validation
+Distinguish between MSE and MAE using examples.,compare,validation
+Write three problems on RNNs for me to solve.,quiz,validation
+Can you evaluate what I know about activation functions?,quiz,validation
+Give me the essentials of loss functions in one minute.,summarize,validation
+Can you evaluate what I know about RNNs?,quiz,validation
+Write three problems on self-attention for me to solve.,quiz,validation
+Set a timed assessment on loss functions.,quiz,validation
+Set a timed assessment on optimizers.,quiz,validation
+Where do supervised learning and unsupervised learning overlap?,compare,validation
+What is the intuition behind attention mechanisms?,explain,validation
+Can you evaluate what I know about attention mechanisms?,quiz,validation
+Write three problems on backpropagation for me to solve.,quiz,validation
+What is the intuition behind convolutional neural networks?,explain,validation
+What should I remember from the chapter on autoencoders?,summarize,validation
+Distinguish between training loss and validation loss using examples.,compare,validation
+Give me the essentials of attention mechanisms in one minute.,summarize,validation
+What should I remember from the chapter on loss functions?,summarize,validation
+Where do precision and recall overlap?,compare,validation
+Distinguish between encoders and decoders using examples.,compare,validation
+Set a timed assessment on gradient descent.,quiz,validation
+Boil the lecture on deep learning down to three ideas.,summarize,validation
+Boil the lecture on dropout down to three ideas.,summarize,validation
+Can you evaluate what I know about batch normalization?,quiz,validation
+Give me the essentials of pooling in one minute.,summarize,validation
+Give me the essentials of self-attention in one minute.,summarize,validation
+Set a timed assessment on word embeddings.,quiz,validation
+Set a timed assessment on activation functions.,quiz,validation
+Can you clarify the section on CNNs?,explain,validation
+Distinguish between max pooling and average pooling using examples.,compare,validation
+What is the intuition behind dropout?,explain,validation
+Boil the lecture on convolutional neural networks down to three ideas.,summarize,validation
+Set a timed assessment on regularization.,quiz,validation
+What is the intuition behind loss functions?,explain,validation
+What is the intuition behind word embeddings?,explain,validation
+How can I tell ReLU apart from sigmoid?,compare,validation
+Where do LSTMs and GRUs overlap?,compare,validation
+Distinguish between CNNs and RNNs using examples.,compare,validation
+Write three problems on data augmentation for me to solve.,quiz,validation
+Write three problems on transformers for me to solve.,quiz,validation
+How can I tell softmax apart from sigmoid?,compare,validation
+What is the intuition behind transfer learning?,explain,validation
+Give me a detailed explanation of pooling.,explain,validation
+How can I tell L1 regularization apart from L2 regularization?,compare,validation
+Set a timed assessment on attention mechanisms.,quiz,validation
+Where do tanh and ReLU overlap?,compare,validation
+Give me a detailed explanation of deep learning.,explain,validation
+What should I remember from the chapter on LSTMs?,summarize,validation
+Where do training loss and validation loss overlap?,compare,validation
+How can I tell precision apart from recall?,compare,validation
+Can you clarify the section on transformers?,explain,validation
+Where do classification and regression overlap?,compare,validation
+Can you evaluate what I know about autoencoders?,quiz,validation
+How can I tell dropout apart from batch normalization?,compare,validation
+How can I tell attention apart from self-attention?,compare,validation
+What is the intuition behind batch normalization?,explain,validation
+Can you clarify the section on dropout?,explain,validation
+Where do transformers and RNNs overlap?,compare,validation
+Write three problems on pooling for me to solve.,quiz,validation
+Can you clarify the section on regularization?,explain,validation
+What is the intuition behind recurrent neural networks?,explain,validation
+Give me the essentials of autoencoders in one minute.,summarize,validation
+Distinguish between gradient descent and stochastic gradient descent using examples.,compare,validation
+Give me a detailed explanation of dropout.,explain,validation
+Set a timed assessment on pooling.,quiz,validation
+What should I remember from the chapter on RNNs?,summarize,validation
+Can you evaluate what I know about dropout?,quiz,validation
+Give me a detailed explanation of batch normalization.,explain,validation
+Can you clarify the section on optimizers?,explain,validation
+Give me a detailed explanation of LSTMs.,explain,validation
+Can you clarify the section on transfer learning?,explain,validation
+Boil the lecture on regularization down to three ideas.,summarize,validation
+Give me the essentials of backpropagation in one minute.,summarize,validation
+Distinguish between LSTMs and GRUs using examples.,compare,validation
+Can you clarify the section on loss functions?,explain,validation
+What problem does the use of RNNs solve?,explain,test
+Give me a fill-in-the-blank task about regularization.,quiz,test
+Give me a fill-in-the-blank task about CNNs.,quiz,test
+Is GANs the same thing as VAEs?,compare,test
+Give me a fill-in-the-blank task about backpropagation.,quiz,test
+Is a batch the same thing as an epoch?,compare,test
+Make a one-page cheat sheet for recurrent neural networks.,summarize,test
+What problem does the use of data augmentation solve?,explain,test
+Trim the slides on word embeddings to the most important facts.,summarize,test
+Trim the slides on overfitting to the most important facts.,summarize,test
+Make a one-page cheat sheet for deep learning.,summarize,test
+Why would someone use supervised learning instead of unsupervised learning?,compare,test
+Trim the slides on deep learning to the most important facts.,summarize,test
+Why would someone use overfitting instead of underfitting?,compare,test
+Is training loss the same thing as validation loss?,compare,test
+What problem does the use of loss functions solve?,explain,test
+What sets supervised learning apart from unsupervised learning?,compare,test
+Make a one-page cheat sheet for GANs.,summarize,test
+Give me a fill-in-the-blank task about optimizers.,quiz,test
+What problem does the use of neural networks solve?,explain,test
+What problem does the use of word embeddings solve?,explain,test
+Trim the slides on dropout to the most important facts.,summarize,test
+What sets ReLU apart from sigmoid?,compare,test
+Find out how much I learned about data augmentation.,quiz,test
+What sets padding apart from striding?,compare,test
+Make a one-page cheat sheet for backpropagation.,summarize,test
+Why would someone use transformers instead of RNNs?,compare,test
+Why would someone use ReLU instead of sigmoid?,compare,test
+Why would someone use fine-tuning instead of feature extraction?,compare,test
+How would you introduce batch normalization to someone new?,explain,test
+Is tanh the same thing as ReLU?,compare,test
+Why would someone use GANs instead of VAEs?,compare,test
+What problem does the use of transfer learning solve?,explain,test
+Make a one-page cheat sheet for gradient descent.,summarize,test
+What sets tanh apart from ReLU?,compare,test
+Let's do a round of MCQs on LSTMs.,quiz,test
+Is classification the same thing as regression?,compare,test
+Make a one-page cheat sheet for autoencoders.,summarize,test
+Trim the slides on convolutional neural networks to the most important facts.,summarize,test
+What sets bias apart from variance?,compare,test
+How would you introduce recurrent neural networks to someone new?,explain,test
+Trim the slides on regularization to the most important facts.,summarize,test
+Is bias the same thing as variance?,compare,test
+Is ReLU the same thing as sigmoid?,compare,test
+Why would someone use gradient descent instead of stochastic gradient descent?,compare,test
+Use an analogy to make sense of neural networks.,explain,test
+Give me a fill-in-the-blank task about GANs.,quiz,test
+Give me a fill-in-the-blank task about convolutional neural networks.,quiz,test
+What sets classification apart from regression?,compare,test
+How would you introduce transformers to someone new?,explain,test
+Why would someone use a batch instead of an epoch?,compare,test
+Why would someone use LSTMs instead of GRUs?,compare,test
+Make a one-page cheat sheet for RNNs.,summarize,test
+Give me a fill-in-the-blank task about overfitting.,quiz,test
+Find out how much I learned about batch normalization.,quiz,test
+Trim the slides on transfer learning to the most important facts.,summarize,test
+How would you introduce deep learning to someone new?,explain,test
+Let's do a round of MCQs on CNNs.,quiz,test
+Give me a fill-in-the-blank task about dropout.,quiz,test
+I only have a minute. What's the gist of batch normalization?,summarize,test
+Trim the slides on CNNs to the most important facts.,summarize,test
+Find out how much I learned about gradient descent.,quiz,test
+Use an analogy to make sense of CNNs.,explain,test
+I only have a minute. What's the gist of transformers?,summarize,test
+Give me a fill-in-the-blank task about batch normalization.,quiz,test
+What problem does the use of LSTMs solve?,explain,test
+I only have a minute. What's the gist of recurrent neural networks?,summarize,test
+How would you introduce dropout to someone new?,explain,test
+What problem does the use of dropout solve?,explain,test
+Let's do a round of MCQs on deep learning.,quiz,test
+What problem does the use of self-attention solve?,explain,test
+Trim the slides on neural networks to the most important facts.,summarize,test
+How would you introduce pooling to someone new?,explain,test
+What sets Adam apart from SGD?,compare,test
+Find out how much I learned about deep learning.,quiz,test
+Let's do a round of MCQs on convolutional neural networks.,quiz,test
+How would you introduce regularization to someone new?,explain,test
+Is max pooling the same thing as average pooling?,compare,test
+What problem does the use of optimizers solve?,explain,test
+Is transformers the same thing as RNNs?,compare,test
+What problem does the use of CNNs solve?,explain,test
+Find out how much I learned about dropout.,quiz,test
+Use an analogy to make sense of gradient descent.,explain,test
+Give me a fill-in-the-blank task about transfer learning.,quiz,test
+How would you introduce gradient descent to someone new?,explain,test
+Why would someone use attention instead of self-attention?,compare,test
+How would you introduce convolutional neural networks to someone new?,explain,test
+I only have a minute. What's the gist of backpropagation?,summarize,test
+Make a one-page cheat sheet for optimizers.,summarize,test
+Let's do a round of MCQs on word embeddings.,quiz,test
+I only have a minute. What's the gist of pooling?,summarize,test
+Is CNNs the same thing as RNNs?,compare,test
+Give me a fill-in-the-blank task about deep learning.,quiz,test
+What sets transformers apart from RNNs?,compare,test
+What sets dropout apart from batch normalization?,compare,test
+Find out how much I learned about overfitting.,quiz,test
+How would you introduce optimizers to someone new?,explain,test
+Why would someone use training loss instead of validation loss?,compare,test
+Let's do a round of MCQs on loss functions.,quiz,test
+I only have a minute. What's the gist of dropout?,summarize,test
+I only have a minute. What's the gist of loss functions?,summarize,test
+How would you introduce word embeddings to someone new?,explain,test
+Use an analogy to make sense of pooling.,explain,test
+Let's do a round of MCQs on batch normalization.,quiz,test
+Make a one-page cheat sheet for overfitting.,summarize,test
+Make a one-page cheat sheet for activation functions.,summarize,test
+How would you introduce autoencoders to someone new?,explain,test
+Let's do a round of MCQs on recurrent neural networks.,quiz,test
+Use an analogy to make sense of transformers.,explain,test
+Use an analogy to make sense of deep learning.,explain,test
+Give me a fill-in-the-blank task about attention mechanisms.,quiz,test
+What problem does the use of convolutional neural networks solve?,explain,test
+How would you introduce transfer learning to someone new?,explain,test
+What problem does the use of backpropagation solve?,explain,test
+How would you introduce backpropagation to someone new?,explain,test
+Use an analogy to make sense of overfitting.,explain,test
+Let's do a round of MCQs on autoencoders.,quiz,test
+Is softmax the same thing as sigmoid?,compare,test
+Is LSTMs the same thing as GRUs?,compare,test
+Why would someone use tanh instead of ReLU?,compare,test
+Make a one-page cheat sheet for loss functions.,summarize,test
+Give me a fill-in-the-blank task about activation functions.,quiz,test
+What problem does the use of transformers solve?,explain,test
+Make a one-page cheat sheet for transfer learning.,summarize,test
+How would you introduce data augmentation to someone new?,explain,test
+What problem does the use of pooling solve?,explain,test
+Trim the slides on gradient descent to the most important facts.,summarize,test
+Make a one-page cheat sheet for pooling.,summarize,test
+What problem does the use of overfitting solve?,explain,test
+Trim the slides on loss functions to the most important facts.,summarize,test
+Give me a fill-in-the-blank task about LSTMs.,quiz,test
+Why would someone use padding instead of striding?,compare,test
+Is attention the same thing as self-attention?,compare,test
+Trim the slides on batch normalization to the most important facts.,summarize,test
+Use an analogy to make sense of recurrent neural networks.,explain,test
+I only have a minute. What's the gist of CNNs?,summarize,test
+Make a one-page cheat sheet for neural networks.,summarize,test
+What sets gradient descent apart from stochastic gradient descent?,compare,test
+Is dropout the same thing as batch normalization?,compare,test
+What sets overfitting apart from underfitting?,compare,test
+What problem does the use of recurrent neural networks solve?,explain,test
+Find out how much I learned about recurrent neural networks.,quiz,test
+Make a one-page cheat sheet for batch normalization.,summarize,test
+Trim the slides on autoencoders to the most important facts.,summarize,test
+Trim the slides on backpropagation to the most important facts.,summarize,test
+I only have a minute. What's the gist of deep learning?,summarize,test
+Let's do a round of MCQs on self-attention.,quiz,test
+Make a one-page cheat sheet for data augmentation.,summarize,test
+Find out how much I learned about self-attention.,quiz,test
+Why would someone use precision instead of recall?,compare,test
+I only have a minute. What's the gist of overfitting?,summarize,test
+Find out how much I learned about word embeddings.,quiz,test
+Make a one-page cheat sheet for CNNs.,summarize,test
+Find out how much I learned about optimizers.,quiz,test
+What problem does the use of GANs solve?,explain,test
+Trim the slides on GANs to the most important facts.,summarize,test
+What problem does the use of activation functions solve?,explain,test
+Make a one-page cheat sheet for regularization.,summarize,test
+What sets GANs apart from VAEs?,compare,test
+Let's do a round of MCQs on transfer learning.,quiz,test
+Make a one-page cheat sheet for LSTMs.,summarize,test
+What problem does the use of autoencoders solve?,explain,test
+I only have a minute. What's the gist of data augmentation?,summarize,test
+Make a one-page cheat sheet for transformers.,summarize,test
+How would you introduce GANs to someone new?,explain,test
+Make a one-page cheat sheet for word embeddings.,summarize,test
+Use an analogy to make sense of optimizers.,explain,test
+Let's do a round of MCQs on activation functions.,quiz,test
+Find out how much I learned about loss functions.,quiz,test
+Use an analogy to make sense of loss functions.,explain,test
+Find out how much I learned about activation functions.,quiz,test
+Give me a fill-in-the-blank task about autoencoders.,quiz,test
+Give me a fill-in-the-blank task about pooling.,quiz,test
+Give me a fill-in-the-blank task about loss functions.,quiz,test
+Why would someone use classification instead of regression?,compare,test
+What sets a perceptron apart from an MLP?,compare,test
+What sets training loss apart from validation loss?,compare,test
+How would you introduce activation functions to someone new?,explain,test
+Give me a fill-in-the-blank task about recurrent neural networks.,quiz,test
+Trim the slides on LSTMs to the most important facts.,summarize,test
+Trim the slides on attention mechanisms to the most important facts.,summarize,test
+Use an analogy to make sense of convolutional neural networks.,explain,test
+I only have a minute. What's the gist of convolutional neural networks?,summarize,test
+Why would someone use L1 regularization instead of L2 regularization?,compare,test
+Why would someone use max pooling instead of average pooling?,compare,test
+Use an analogy to make sense of autoencoders.,explain,test
+What problem does the use of batch normalization solve?,explain,test
+Use an analogy to make sense of self-attention.,explain,test
+Make a one-page cheat sheet for self-attention.,summarize,test
+I only have a minute. What's the gist of word embeddings?,summarize,test
+What problem does the use of attention mechanisms solve?,explain,test
+Why would someone use dropout instead of batch normalization?,compare,test
+Give me a fill-in-the-blank task about word embeddings.,quiz,test
+Find out how much I learned about CNNs.,quiz,test
+How would you introduce attention mechanisms to someone new?,explain,test
+I only have a minute. What's the gist of optimizers?,summarize,test
+Trim the slides on transformers to the most important facts.,summarize,test
+Make a one-page cheat sheet for dropout.,summarize,test
+Give me a fill-in-the-blank task about transformers.,quiz,test
+Is gradient descent the same thing as stochastic gradient descent?,compare,test
+How would you introduce neural networks to someone new?,explain,test
+Trim the slides on activation functions to the most important facts.,summarize,test
+Is fine-tuning the same thing as feature extraction?,compare,test
+Find out how much I learned about regularization.,quiz,test
+Find out how much I learned about attention mechanisms.,quiz,test
+Let's do a round of MCQs on RNNs.,quiz,test
+Use an analogy to make sense of batch normalization.,explain,test
+Why would someone use softmax instead of sigmoid?,compare,test
+What sets softmax apart from sigmoid?,compare,test
+Is padding the same thing as striding?,compare,test
+Is MSE the same thing as MAE?,compare,test
+Trim the slides on data augmentation to the most important facts.,summarize,test
+Give me a fill-in-the-blank task about RNNs.,quiz,test
+Why would someone use CNNs instead of RNNs?,compare,test
+Find out how much I learned about transfer learning.,quiz,test
+Let's do a round of MCQs on gradient descent.,quiz,test
+Use an analogy to make sense of dropout.,explain,test
+Make a one-page cheat sheet for convolutional neural networks.,summarize,test
+Is supervised learning the same thing as unsupervised learning?,compare,test
+Find out how much I learned about backpropagation.,quiz,test
+Let's do a round of MCQs on optimizers.,quiz,test
+I only have a minute. What's the gist of attention mechanisms?,summarize,test
+I only have a minute. What's the gist of regularization?,summarize,test
+Use an analogy to make sense of GANs.,explain,test
+Let's do a round of MCQs on overfitting.,quiz,test
+Trim the slides on self-attention to the most important facts.,summarize,test
+Is encoders the same thing as decoders?,compare,test
+What sets a batch apart from an epoch?,compare,test
+Use an analogy to make sense of LSTMs.,explain,test
+Give me a fill-in-the-blank task about neural networks.,quiz,test
+Let's do a round of MCQs on attention mechanisms.,quiz,test
+Let's do a round of MCQs on data augmentation.,quiz,test
+Give me a fill-in-the-blank task about data augmentation.,quiz,test
+Find out how much I learned about autoencoders.,quiz,test
+What problem does the use of regularization solve?,explain,test
+Is Adam the same thing as SGD?,compare,test
+I only have a minute. What's the gist of neural networks?,summarize,test
+What sets MSE apart from MAE?,compare,test
+Trim the slides on optimizers to the most important facts.,summarize,test
+How would you introduce self-attention to someone new?,explain,test
+I only have a minute. What's the gist of activation functions?,summarize,test
+How would you introduce loss functions to someone new?,explain,test
+I only have a minute. What's the gist of autoencoders?,summarize,test
+Let's do a round of MCQs on pooling.,quiz,test
+Why would someone use a perceptron instead of an MLP?,compare,test
+Give me a fill-in-the-blank task about gradient descent.,quiz,test
+How would you introduce LSTMs to someone new?,explain,test
+Let's do a round of MCQs on backpropagation.,quiz,test
+Let's do a round of MCQs on neural networks.,quiz,test
+I only have a minute. What's the gist of GANs?,summarize,test
+Find out how much I learned about neural networks.,quiz,test
+Make a one-page cheat sheet for attention mechanisms.,summarize,test
+I only have a minute. What's the gist of self-attention?,summarize,test
+What problem does the use of deep learning solve?,explain,test
+What sets L1 regularization apart from L2 regularization?,compare,test
+Find out how much I learned about pooling.,quiz,test
+Find out how much I learned about GANs.,quiz,test
+I only have a minute. What's the gist of transfer learning?,summarize,test
+Why would someone use Adam instead of SGD?,compare,test
+Give me a fill-in-the-blank task about self-attention.,quiz,test
+Trim the slides on recurrent neural networks to the most important facts.,summarize,test
+How would you introduce CNNs to someone new?,explain,test
+I only have a minute. What's the gist of LSTMs?,summarize,test
+Is overfitting the same thing as underfitting?,compare,test
+Use an analogy to make sense of data augmentation.,explain,test
+Find out how much I learned about convolutional neural networks.,quiz,test
+What problem does the use of gradient descent solve?,explain,test
+Is a perceptron the same thing as an MLP?,compare,test
+Use an analogy to make sense of transfer learning.,explain,test
+Why would someone use MSE instead of MAE?,compare,test
+Is precision the same thing as recall?,compare,test
+What sets attention apart from self-attention?,compare,test
+Let's do a round of MCQs on regularization.,quiz,test
+I only have a minute. What's the gist of RNNs?,summarize,test
+What sets max pooling apart from average pooling?,compare,test
+How would you introduce RNNs to someone new?,explain,test
+Why would someone use encoders instead of decoders?,compare,test
+Find out how much I learned about RNNs.,quiz,test
+Why would someone use bias instead of variance?,compare,test
+Use an analogy to make sense of RNNs.,explain,test
+Use an analogy to make sense of regularization.,explain,test
+Trim the slides on RNNs to the most important facts.,summarize,test
+Find out how much I learned about LSTMs.,quiz,test
+Use an analogy to make sense of attention mechanisms.,explain,test
+How would you introduce overfitting to someone new?,explain,test
+What sets precision apart from recall?,compare,test
+What sets encoders apart from decoders?,compare,test
+Let's do a round of MCQs on dropout.,quiz,test
+Use an analogy to make sense of word embeddings.,explain,test
+Is L1 regularization the same thing as L2 regularization?,compare,test
+Find out how much I learned about transformers.,quiz,test
+Use an analogy to make sense of backpropagation.,explain,test
+Trim the slides on pooling to the most important facts.,summarize,test
+Let's do a round of MCQs on transformers.,quiz,test
+What sets LSTMs apart from GRUs?,compare,test
+What sets fine-tuning apart from feature extraction?,compare,test
+Use an analogy to make sense of activation functions.,explain,test
+What sets CNNs apart from RNNs?,compare,test
+I only have a minute. What's the gist of gradient descent?,summarize,test
+Let's do a round of MCQs on GANs.,quiz,test

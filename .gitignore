@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded documents
+storage/documents/*
+storage/indexes/*
+
+# Cached embeddings
+ml/embeddings/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
