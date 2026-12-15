@@ -1,12 +1,30 @@
 # NeuroTutor AI
 
-NeuroTutor AI is a local study assistant for English lecture notes. Upload a PDF to ask questions, summarize a lecture, compare concepts, or take an adaptive multiple-choice quiz. The app cites lecture pages when available and saves conversations and completed quizzes for each student profile.
+![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB) ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B) ![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-214B47) ![Qdrant](https://img.shields.io/badge/Search-Qdrant-B12D52) ![Ollama](https://img.shields.io/badge/Local_inference-Ollama-343841)
+
+**Turn an English lecture PDF into a study session.** Ask a question, check the cited page, then take a quiz that adjusts its difficulty after each answer. NeuroTutor runs locally with Qwen 2.5 and MiniLM through Ollama.
+
+[Installation](#install-from-github) · [Architecture](#how-it-works) · [Model results](#model-results) · [Training notebook](ml/notebooks/intent_classification.ipynb)
+
+![Study room showing a question about hierarchical features and a reference to page 3](docs/media/study.png)
+
+| Adaptive quiz | Learning dashboard |
+| --- | --- |
+| ![Multiple-choice question with four answer buttons](docs/media/quiz.png) | ![Dashboard showing accuracy and recent quiz scores](docs/media/dashboard.png) |
+| Answer one question at a time and review the explanation. | Track accuracy across completed quizzes and revisit recent results. |
+
+*Screenshots show the Streamlit interface with simulated responses and sample student data. The classifier results below come from the training experiments.*
 
 ## Install from GitHub
 
 Use **64-bit Python 3.12** and [Ollama](https://ollama.com/download). The application uses SQLite and local Qdrant storage. No separate database server, Docker container, API key, or model training is required.
 
-Download and extract the repository ZIP, or use **Code → Local → HTTPS** on GitHub to copy the repository URL and run `git clone` with that URL. Open a terminal in the extracted or cloned folder containing `start.ps1` and `requirements.txt`.
+Clone the repository, then run the setup commands from its root directory.
+
+```bash
+git clone https://github.com/MazenAtif/NeuroTutor-AI.git
+cd NeuroTutor-AI
+```
 
 ### 1. Prepare Ollama
 
@@ -98,26 +116,29 @@ Compare CNN and RNN.
 
 ## How it works
 
-```text
-Streamlit -> FastAPI -> Controllers -> SQLAlchemy -> SQLite
-                             |
-                         LangGraph
-                             |
-              +--------------+---------------+
-              |                              |
-         General chat                  Study requests
-              |                              |
-             Qwen                    Intent classifier
-                                             |
-                              +--------------+-------------+
-                              |                            |
-                     Explain, summarize,              Adaptive quiz
-                         or compare                        |
-                              |                            |
-                              +---- Lecture retrieval -----+
-                                             |
-                                    Qdrant and Qwen
+```mermaid
+flowchart TD
+    UI[Streamlit] --> API[FastAPI controllers]
+    API --> DB[(SQLite via SQLAlchemy)]
+    API -->|Upload PDF| PDF[PyMuPDF and page-aware chunking]
+    PDF --> EMB[MiniLM embeddings] --> V[(Qdrant)]
+    API -->|Ask a question| G[LangGraph tutor]
+    G -->|Greeting| L[Qwen 2.5 via Ollama]
+    G -->|Study request| C[Two MLPs with soft voting]
+    C -->|Low confidence| F[Qwen intent fallback]
+    C -->|High confidence| R{Study route}
+    F --> R
+    R -->|Explain or compare| H[Hybrid retrieval]
+    R -->|Summarize| S[Lecture sections]
+    R -->|Quiz| Q[Adaptive quiz graph]
+    Q --> H
+    V --> H
+    V --> S
+    H --> L
+    S --> L
 ```
+
+Hybrid retrieval combines semantic similarity with TF-IDF keyword matching using **reciprocal rank fusion**. For example, a question about feature learning can match a passage by meaning while exact terms help prioritize relevant slide headings.
 
 ### Intent classification
 
@@ -130,7 +151,24 @@ A separate route handles greetings and questions about the assistant. For study 
 
 The ensemble combines the class probabilities using **soft voting**. When confidence falls below the configured threshold, Qwen helps select the study route. The two classifiers have **421,128 trainable parameters** in total. The project uses pretrained MiniLM for embeddings and pretrained Qwen for generation without fine-tuning either model.
 
-The ensemble achieved **91.33% validation accuracy** and **90% accuracy on 40 additional examples**. These figures measure intent classification. Answer quality and citation accuracy require separate evaluation.
+### Model results
+
+The dataset contains 2,000 generated requests across four intents. The table compares the models on the same 300 validation examples, with 75 examples per class.
+
+| Model | Validation accuracy | Macro F1 | Validation loss |
+| --- | ---: | ---: | ---: |
+| Word TF-IDF + MLP | 59.00% | 0.5264 | 0.9042 |
+| Character TF-IDF + MLP | 89.67% | 0.8941 | 0.3872 |
+| MiniLM + MLP | 85.33% | 0.8506 | 0.3059 |
+| **Soft voting ensemble** | **91.33%** | **0.9110** | **0.2914** |
+
+![Validation confusion matrix for the ensemble](ml/evaluation/ensemble_confusion_matrix.png)
+
+The ensemble classified **274 of 300** validation requests correctly. Its main error was routing 25 explanation requests to summarization. On a separate [40-prompt evaluation](ml/evaluation/ensemble_evaluation.csv), it classified 36 correctly.
+
+These scores measure intent routing on generated examples. They do not establish how accurately the system answers lecture questions or cites evidence.
+
+[Compare all experiments](ml/evaluation/all_experiments.png) · [View metrics as CSV](ml/evaluation/final_comparison.csv) · [Inspect the dataset generator](ml/generate_dataset.py)
 
 ### Retrieval-augmented generation
 
@@ -198,8 +236,3 @@ python -m jupyter lab ml/notebooks/intent_classification.ipynb
 ```
 
 Keep Ollama running for the embedding cells. Back up the saved classifier before rerunning export cells.
-
-## Before publishing
-
-Include `backend/.env.example`, all four requirements files and `ml/artifacts/intent_ensemble_v2.joblib`. The trained model is required at startup. Do not commit `backend/.env`, virtual environments, personal PDFs, database files or local indexes. Inspect notebook outputs for private data before publishing.
-
